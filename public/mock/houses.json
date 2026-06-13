@@ -1,0 +1,6436 @@
+[
+  {
+    "id": "house_build_proj_001_1_0101",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0101",
+    "floor": 1,
+    "status": "AVAILABLE",
+    "listPrice": 37201
+  },
+  {
+    "id": "house_build_proj_001_1_0102",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0102",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 37201,
+    "actualPrice": 33995
+  },
+  {
+    "id": "house_build_proj_001_1_0103",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0103",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 43211,
+    "actualPrice": 42520
+  },
+  {
+    "id": "house_build_proj_001_1_0201",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0201",
+    "floor": 2,
+    "status": "SOLD",
+    "listPrice": 30181,
+    "actualPrice": 29485
+  },
+  {
+    "id": "house_build_proj_001_1_0202",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0202",
+    "floor": 2,
+    "status": "SOLD",
+    "listPrice": 31490,
+    "actualPrice": 30492
+  },
+  {
+    "id": "house_build_proj_001_1_0203",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0203",
+    "floor": 2,
+    "status": "SUBSCRIBED",
+    "listPrice": 37313
+  },
+  {
+    "id": "house_build_proj_001_1_0301",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0301",
+    "floor": 3,
+    "status": "SOLD",
+    "listPrice": 43470,
+    "actualPrice": 40498
+  },
+  {
+    "id": "house_build_proj_001_1_0302",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0302",
+    "floor": 3,
+    "status": "SOLD",
+    "listPrice": 37424,
+    "actualPrice": 36235
+  },
+  {
+    "id": "house_build_proj_001_1_0303",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0303",
+    "floor": 3,
+    "status": "AVAILABLE",
+    "listPrice": 30272
+  },
+  {
+    "id": "house_build_proj_001_1_0401",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0401",
+    "floor": 4,
+    "status": "SOLD",
+    "listPrice": 31679,
+    "actualPrice": 31015
+  },
+  {
+    "id": "house_build_proj_001_1_0402",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0402",
+    "floor": 4,
+    "status": "SOLD",
+    "listPrice": 37536,
+    "actualPrice": 34177
+  },
+  {
+    "id": "house_build_proj_001_1_0403",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0403",
+    "floor": 4,
+    "status": "SOLD",
+    "listPrice": 37536,
+    "actualPrice": 34907
+  },
+  {
+    "id": "house_build_proj_001_1_0501",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0501",
+    "floor": 5,
+    "status": "SOLD",
+    "listPrice": 31773,
+    "actualPrice": 29815
+  },
+  {
+    "id": "house_build_proj_001_1_0502",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0502",
+    "floor": 5,
+    "status": "LOCKED",
+    "listPrice": 31773
+  },
+  {
+    "id": "house_build_proj_001_1_0503",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0503",
+    "floor": 5,
+    "status": "SOLD",
+    "listPrice": 31773,
+    "actualPrice": 30384
+  },
+  {
+    "id": "house_build_proj_001_1_0601",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0601",
+    "floor": 6,
+    "status": "SOLD",
+    "listPrice": 37759,
+    "actualPrice": 35431
+  },
+  {
+    "id": "house_build_proj_001_1_0602",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0602",
+    "floor": 6,
+    "status": "LOCKED",
+    "listPrice": 30542
+  },
+  {
+    "id": "house_build_proj_001_1_0603",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0603",
+    "floor": 6,
+    "status": "SOLD",
+    "listPrice": 31867,
+    "actualPrice": 28747
+  },
+  {
+    "id": "house_build_proj_001_1_0701",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0701",
+    "floor": 7,
+    "status": "SUBSCRIBED",
+    "listPrice": 37871
+  },
+  {
+    "id": "house_build_proj_001_1_0702",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0702",
+    "floor": 7,
+    "status": "AVAILABLE",
+    "listPrice": 31961
+  },
+  {
+    "id": "house_build_proj_001_1_0703",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0703",
+    "floor": 7,
+    "status": "SOLD",
+    "listPrice": 31961,
+    "actualPrice": 31029
+  },
+  {
+    "id": "house_build_proj_001_1_0801",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0801",
+    "floor": 8,
+    "status": "SOLD",
+    "listPrice": 44118,
+    "actualPrice": 41497
+  },
+  {
+    "id": "house_build_proj_001_1_0802",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0802",
+    "floor": 8,
+    "status": "SOLD",
+    "listPrice": 44118,
+    "actualPrice": 42707
+  },
+  {
+    "id": "house_build_proj_001_1_0803",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0803",
+    "floor": 8,
+    "status": "SOLD",
+    "listPrice": 32055,
+    "actualPrice": 29620
+  },
+  {
+    "id": "house_build_proj_001_1_0901",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0901",
+    "floor": 9,
+    "status": "SUBSCRIBED",
+    "listPrice": 30813
+  },
+  {
+    "id": "house_build_proj_001_1_0902",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0902",
+    "floor": 9,
+    "status": "AVAILABLE",
+    "listPrice": 32150
+  },
+  {
+    "id": "house_build_proj_001_1_0903",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0903",
+    "floor": 9,
+    "status": "AVAILABLE",
+    "listPrice": 44248
+  },
+  {
+    "id": "house_build_proj_001_1_1001",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1001",
+    "floor": 10,
+    "status": "SOLD",
+    "listPrice": 44378,
+    "actualPrice": 40297
+  },
+  {
+    "id": "house_build_proj_001_1_1002",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1002",
+    "floor": 10,
+    "status": "SOLD",
+    "listPrice": 38205,
+    "actualPrice": 35872
+  },
+  {
+    "id": "house_build_proj_001_1_1003",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1003",
+    "floor": 10,
+    "status": "AVAILABLE",
+    "listPrice": 30903
+  },
+  {
+    "id": "house_build_proj_001_1_1101",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1101",
+    "floor": 11,
+    "status": "SOLD",
+    "listPrice": 38317,
+    "actualPrice": 34535
+  },
+  {
+    "id": "house_build_proj_001_1_1102",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1102",
+    "floor": 11,
+    "status": "SOLD",
+    "listPrice": 38317,
+    "actualPrice": 35260
+  },
+  {
+    "id": "house_build_proj_001_1_1103",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1103",
+    "floor": 11,
+    "status": "AVAILABLE",
+    "listPrice": 44507
+  },
+  {
+    "id": "house_build_proj_001_1_1201",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1201",
+    "floor": 12,
+    "status": "AVAILABLE",
+    "listPrice": 38429
+  },
+  {
+    "id": "house_build_proj_001_1_1202",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1202",
+    "floor": 12,
+    "status": "SOLD",
+    "listPrice": 32432,
+    "actualPrice": 31857
+  },
+  {
+    "id": "house_build_proj_001_1_1203",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1203",
+    "floor": 12,
+    "status": "LOCKED",
+    "listPrice": 38429
+  },
+  {
+    "id": "house_build_proj_001_1_1301",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1301",
+    "floor": 13,
+    "status": "AVAILABLE",
+    "listPrice": 31174
+  },
+  {
+    "id": "house_build_proj_001_1_1302",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1302",
+    "floor": 13,
+    "status": "AVAILABLE",
+    "listPrice": 32526
+  },
+  {
+    "id": "house_build_proj_001_1_1303",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1303",
+    "floor": 13,
+    "status": "SOLD",
+    "listPrice": 31174,
+    "actualPrice": 28886
+  },
+  {
+    "id": "house_build_proj_001_1_1401",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1401",
+    "floor": 14,
+    "status": "SOLD",
+    "listPrice": 31265,
+    "actualPrice": 29107
+  },
+  {
+    "id": "house_build_proj_001_1_1402",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1402",
+    "floor": 14,
+    "status": "SUBSCRIBED",
+    "listPrice": 31265
+  },
+  {
+    "id": "house_build_proj_001_1_1403",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1403",
+    "floor": 14,
+    "status": "SOLD",
+    "listPrice": 44896,
+    "actualPrice": 42119
+  },
+  {
+    "id": "house_build_proj_001_1_1501",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1501",
+    "floor": 15,
+    "status": "SOLD",
+    "listPrice": 38763,
+    "actualPrice": 36519
+  },
+  {
+    "id": "house_build_proj_001_1_1502",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1502",
+    "floor": 15,
+    "status": "LOCKED",
+    "listPrice": 38763
+  },
+  {
+    "id": "house_build_proj_001_1_1503",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1503",
+    "floor": 15,
+    "status": "SOLD",
+    "listPrice": 32715,
+    "actualPrice": 32363
+  },
+  {
+    "id": "house_build_proj_001_1_1601",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1601",
+    "floor": 16,
+    "status": "SOLD",
+    "listPrice": 38875,
+    "actualPrice": 35586
+  },
+  {
+    "id": "house_build_proj_001_1_1602",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1602",
+    "floor": 16,
+    "status": "SOLD",
+    "listPrice": 45155,
+    "actualPrice": 41033
+  },
+  {
+    "id": "house_build_proj_001_1_1603",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1603",
+    "floor": 16,
+    "status": "SOLD",
+    "listPrice": 45155,
+    "actualPrice": 44501
+  },
+  {
+    "id": "house_build_proj_001_1_1701",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1701",
+    "floor": 17,
+    "status": "SOLD",
+    "listPrice": 45285,
+    "actualPrice": 43927
+  },
+  {
+    "id": "house_build_proj_001_1_1702",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1702",
+    "floor": 17,
+    "status": "AVAILABLE",
+    "listPrice": 31535
+  },
+  {
+    "id": "house_build_proj_001_1_1703",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1703",
+    "floor": 17,
+    "status": "SOLD",
+    "listPrice": 38987,
+    "actualPrice": 36700
+  },
+  {
+    "id": "house_build_proj_001_1_1801",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1801",
+    "floor": 18,
+    "status": "SOLD",
+    "listPrice": 39098,
+    "actualPrice": 36948
+  },
+  {
+    "id": "house_build_proj_001_1_1802",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1802",
+    "floor": 18,
+    "status": "SOLD",
+    "listPrice": 31626,
+    "actualPrice": 31166
+  },
+  {
+    "id": "house_build_proj_001_1_1803",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1803",
+    "floor": 18,
+    "status": "SOLD",
+    "listPrice": 45415,
+    "actualPrice": 44783
+  },
+  {
+    "id": "house_build_proj_001_1_1901",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1901",
+    "floor": 19,
+    "status": "SOLD",
+    "listPrice": 39210,
+    "actualPrice": 36824
+  },
+  {
+    "id": "house_build_proj_001_1_1902",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1902",
+    "floor": 19,
+    "status": "SOLD",
+    "listPrice": 39210,
+    "actualPrice": 38103
+  },
+  {
+    "id": "house_build_proj_001_1_1903",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1903",
+    "floor": 19,
+    "status": "SOLD",
+    "listPrice": 45544,
+    "actualPrice": 42928
+  },
+  {
+    "id": "house_build_proj_001_1_2001",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2001",
+    "floor": 20,
+    "status": "AVAILABLE",
+    "listPrice": 39321
+  },
+  {
+    "id": "house_build_proj_001_1_2002",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2002",
+    "floor": 20,
+    "status": "SOLD",
+    "listPrice": 39321,
+    "actualPrice": 35746
+  },
+  {
+    "id": "house_build_proj_001_1_2003",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2003",
+    "floor": 20,
+    "status": "SOLD",
+    "listPrice": 33186,
+    "actualPrice": 32596
+  },
+  {
+    "id": "house_build_proj_001_1_2101",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2101",
+    "floor": 21,
+    "status": "SOLD",
+    "listPrice": 33280,
+    "actualPrice": 31204
+  },
+  {
+    "id": "house_build_proj_001_1_2102",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2102",
+    "floor": 21,
+    "status": "SOLD",
+    "listPrice": 45804,
+    "actualPrice": 41253
+  },
+  {
+    "id": "house_build_proj_001_1_2103",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2103",
+    "floor": 21,
+    "status": "SOLD",
+    "listPrice": 39433,
+    "actualPrice": 38437
+  },
+  {
+    "id": "house_build_proj_001_1_2201",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2201",
+    "floor": 22,
+    "status": "AVAILABLE",
+    "listPrice": 45933
+  },
+  {
+    "id": "house_build_proj_001_1_2202",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2202",
+    "floor": 22,
+    "status": "SOLD",
+    "listPrice": 31987,
+    "actualPrice": 30672
+  },
+  {
+    "id": "house_build_proj_001_1_2203",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2203",
+    "floor": 22,
+    "status": "SOLD",
+    "listPrice": 31987,
+    "actualPrice": 31441
+  },
+  {
+    "id": "house_build_proj_001_1_2301",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2301",
+    "floor": 23,
+    "status": "AVAILABLE",
+    "listPrice": 46063
+  },
+  {
+    "id": "house_build_proj_001_1_2302",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2302",
+    "floor": 23,
+    "status": "SOLD",
+    "listPrice": 46063,
+    "actualPrice": 43827
+  },
+  {
+    "id": "house_build_proj_001_1_2303",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2303",
+    "floor": 23,
+    "status": "AVAILABLE",
+    "listPrice": 33468
+  },
+  {
+    "id": "house_build_proj_001_1_2401",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2401",
+    "floor": 24,
+    "status": "SOLD",
+    "listPrice": 33562,
+    "actualPrice": 32270
+  },
+  {
+    "id": "house_build_proj_001_1_2402",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2402",
+    "floor": 24,
+    "status": "LOCKED",
+    "listPrice": 32167
+  },
+  {
+    "id": "house_build_proj_001_1_2403",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2403",
+    "floor": 24,
+    "status": "SUBSCRIBED",
+    "listPrice": 46193
+  },
+  {
+    "id": "house_build_proj_001_1_2501",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2501",
+    "floor": 25,
+    "status": "SOLD",
+    "listPrice": 39879,
+    "actualPrice": 38903
+  },
+  {
+    "id": "house_build_proj_001_1_2502",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2502",
+    "floor": 25,
+    "status": "SOLD",
+    "listPrice": 32258,
+    "actualPrice": 30988
+  },
+  {
+    "id": "house_build_proj_001_1_2503",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2503",
+    "floor": 25,
+    "status": "SOLD",
+    "listPrice": 39879,
+    "actualPrice": 36354
+  },
+  {
+    "id": "house_build_proj_001_1_2601",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2601",
+    "floor": 26,
+    "status": "SOLD",
+    "listPrice": 46452,
+    "actualPrice": 43107
+  },
+  {
+    "id": "house_build_proj_001_1_2602",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2602",
+    "floor": 26,
+    "status": "LOCKED",
+    "listPrice": 39991
+  },
+  {
+    "id": "house_build_proj_001_1_2603",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2603",
+    "floor": 26,
+    "status": "SOLD",
+    "listPrice": 32348,
+    "actualPrice": 29917
+  },
+  {
+    "id": "house_build_proj_001_1_2701",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2701",
+    "floor": 27,
+    "status": "LOCKED",
+    "listPrice": 33845
+  },
+  {
+    "id": "house_build_proj_001_1_2702",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2702",
+    "floor": 27,
+    "status": "AVAILABLE",
+    "listPrice": 32438
+  },
+  {
+    "id": "house_build_proj_001_1_2703",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2703",
+    "floor": 27,
+    "status": "SOLD",
+    "listPrice": 32438,
+    "actualPrice": 30891
+  },
+  {
+    "id": "house_build_proj_001_1_2801",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2801",
+    "floor": 28,
+    "status": "SOLD",
+    "listPrice": 32528,
+    "actualPrice": 31886
+  },
+  {
+    "id": "house_build_proj_001_1_2802",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2802",
+    "floor": 28,
+    "status": "SOLD",
+    "listPrice": 46711,
+    "actualPrice": 43011
+  },
+  {
+    "id": "house_build_proj_001_1_2803",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2803",
+    "floor": 28,
+    "status": "SUBSCRIBED",
+    "listPrice": 33939
+  },
+  {
+    "id": "house_build_proj_001_1_2901",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2901",
+    "floor": 29,
+    "status": "SUBSCRIBED",
+    "listPrice": 34033
+  },
+  {
+    "id": "house_build_proj_001_1_2902",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2902",
+    "floor": 29,
+    "status": "SOLD",
+    "listPrice": 32619,
+    "actualPrice": 31564
+  },
+  {
+    "id": "house_build_proj_001_1_2903",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2903",
+    "floor": 29,
+    "status": "AVAILABLE",
+    "listPrice": 34033
+  },
+  {
+    "id": "house_build_proj_001_1_3001",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "3001",
+    "floor": 30,
+    "status": "AVAILABLE",
+    "listPrice": 32709
+  },
+  {
+    "id": "house_build_proj_001_1_3002",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "3002",
+    "floor": 30,
+    "status": "LOCKED",
+    "listPrice": 46970
+  },
+  {
+    "id": "house_build_proj_001_1_3003",
+    "buildingId": "build_proj_001_1",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "3003",
+    "floor": 30,
+    "status": "AVAILABLE",
+    "listPrice": 40437
+  },
+  {
+    "id": "house_build_proj_001_2_0101",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0101",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 31396,
+    "actualPrice": 30735
+  },
+  {
+    "id": "house_build_proj_001_2_0102",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0102",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 37201,
+    "actualPrice": 35366
+  },
+  {
+    "id": "house_build_proj_001_2_0201",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0201",
+    "floor": 2,
+    "status": "AVAILABLE",
+    "listPrice": 31490
+  },
+  {
+    "id": "house_build_proj_001_2_0202",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0202",
+    "floor": 2,
+    "status": "SUBSCRIBED",
+    "listPrice": 30181
+  },
+  {
+    "id": "house_build_proj_001_2_0301",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0301",
+    "floor": 3,
+    "status": "SUBSCRIBED",
+    "listPrice": 37424
+  },
+  {
+    "id": "house_build_proj_001_2_0302",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0302",
+    "floor": 3,
+    "status": "SOLD",
+    "listPrice": 37424,
+    "actualPrice": 34177
+  },
+  {
+    "id": "house_build_proj_001_2_0401",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0401",
+    "floor": 4,
+    "status": "AVAILABLE",
+    "listPrice": 30362
+  },
+  {
+    "id": "house_build_proj_001_2_0402",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0402",
+    "floor": 4,
+    "status": "LOCKED",
+    "listPrice": 43600
+  },
+  {
+    "id": "house_build_proj_001_2_0501",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0501",
+    "floor": 5,
+    "status": "LOCKED",
+    "listPrice": 30452
+  },
+  {
+    "id": "house_build_proj_001_2_0502",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0502",
+    "floor": 5,
+    "status": "AVAILABLE",
+    "listPrice": 37647
+  },
+  {
+    "id": "house_build_proj_001_2_0601",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0601",
+    "floor": 6,
+    "status": "AVAILABLE",
+    "listPrice": 37759
+  },
+  {
+    "id": "house_build_proj_001_2_0602",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0602",
+    "floor": 6,
+    "status": "AVAILABLE",
+    "listPrice": 30542
+  },
+  {
+    "id": "house_build_proj_001_2_0701",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0701",
+    "floor": 7,
+    "status": "SOLD",
+    "listPrice": 30633,
+    "actualPrice": 30099
+  },
+  {
+    "id": "house_build_proj_001_2_0702",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0702",
+    "floor": 7,
+    "status": "AVAILABLE",
+    "listPrice": 31961
+  },
+  {
+    "id": "house_build_proj_001_2_0801",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0801",
+    "floor": 8,
+    "status": "AVAILABLE",
+    "listPrice": 44118
+  },
+  {
+    "id": "house_build_proj_001_2_0802",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0802",
+    "floor": 8,
+    "status": "AVAILABLE",
+    "listPrice": 30723
+  },
+  {
+    "id": "house_build_proj_001_2_0901",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0901",
+    "floor": 9,
+    "status": "SOLD",
+    "listPrice": 32150,
+    "actualPrice": 30323
+  },
+  {
+    "id": "house_build_proj_001_2_0902",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0902",
+    "floor": 9,
+    "status": "SOLD",
+    "listPrice": 30813,
+    "actualPrice": 29399
+  },
+  {
+    "id": "house_build_proj_001_2_1001",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1001",
+    "floor": 10,
+    "status": "SOLD",
+    "listPrice": 38205,
+    "actualPrice": 34473
+  },
+  {
+    "id": "house_build_proj_001_2_1002",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1002",
+    "floor": 10,
+    "status": "SOLD",
+    "listPrice": 30903,
+    "actualPrice": 30029
+  },
+  {
+    "id": "house_build_proj_001_2_1101",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1101",
+    "floor": 11,
+    "status": "SOLD",
+    "listPrice": 38317,
+    "actualPrice": 34583
+  },
+  {
+    "id": "house_build_proj_001_2_1102",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1102",
+    "floor": 11,
+    "status": "SOLD",
+    "listPrice": 32338,
+    "actualPrice": 30827
+  },
+  {
+    "id": "house_build_proj_001_2_1201",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1201",
+    "floor": 12,
+    "status": "SUBSCRIBED",
+    "listPrice": 32432
+  },
+  {
+    "id": "house_build_proj_001_2_1202",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1202",
+    "floor": 12,
+    "status": "SOLD",
+    "listPrice": 32432,
+    "actualPrice": 29956
+  },
+  {
+    "id": "house_build_proj_001_2_1301",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1301",
+    "floor": 13,
+    "status": "SOLD",
+    "listPrice": 31174,
+    "actualPrice": 30251
+  },
+  {
+    "id": "house_build_proj_001_2_1302",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1302",
+    "floor": 13,
+    "status": "SOLD",
+    "listPrice": 32526,
+    "actualPrice": 31429
+  },
+  {
+    "id": "house_build_proj_001_2_1401",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1401",
+    "floor": 14,
+    "status": "SUBSCRIBED",
+    "listPrice": 32620
+  },
+  {
+    "id": "house_build_proj_001_2_1402",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1402",
+    "floor": 14,
+    "status": "AVAILABLE",
+    "listPrice": 44896
+  },
+  {
+    "id": "house_build_proj_001_2_1501",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1501",
+    "floor": 15,
+    "status": "SOLD",
+    "listPrice": 31355,
+    "actualPrice": 30487
+  },
+  {
+    "id": "house_build_proj_001_2_1502",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1502",
+    "floor": 15,
+    "status": "AVAILABLE",
+    "listPrice": 45026
+  },
+  {
+    "id": "house_build_proj_001_2_1601",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1601",
+    "floor": 16,
+    "status": "AVAILABLE",
+    "listPrice": 38875
+  },
+  {
+    "id": "house_build_proj_001_2_1602",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1602",
+    "floor": 16,
+    "status": "SOLD",
+    "listPrice": 32809,
+    "actualPrice": 31688
+  },
+  {
+    "id": "house_build_proj_001_2_1701",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1701",
+    "floor": 17,
+    "status": "SOLD",
+    "listPrice": 32903,
+    "actualPrice": 31019
+  },
+  {
+    "id": "house_build_proj_001_2_1702",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1702",
+    "floor": 17,
+    "status": "SOLD",
+    "listPrice": 32903,
+    "actualPrice": 30939
+  },
+  {
+    "id": "house_build_proj_001_2_1801",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1801",
+    "floor": 18,
+    "status": "SOLD",
+    "listPrice": 32997,
+    "actualPrice": 29894
+  },
+  {
+    "id": "house_build_proj_001_2_1802",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1802",
+    "floor": 18,
+    "status": "SOLD",
+    "listPrice": 45415,
+    "actualPrice": 43914
+  },
+  {
+    "id": "house_build_proj_001_2_1901",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1901",
+    "floor": 19,
+    "status": "AVAILABLE",
+    "listPrice": 45544
+  },
+  {
+    "id": "house_build_proj_001_2_1902",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1902",
+    "floor": 19,
+    "status": "SOLD",
+    "listPrice": 33091,
+    "actualPrice": 32132
+  },
+  {
+    "id": "house_build_proj_001_2_2001",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2001",
+    "floor": 20,
+    "status": "SUBSCRIBED",
+    "listPrice": 45674
+  },
+  {
+    "id": "house_build_proj_001_2_2002",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2002",
+    "floor": 20,
+    "status": "SOLD",
+    "listPrice": 31806,
+    "actualPrice": 30449
+  },
+  {
+    "id": "house_build_proj_001_2_2101",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2101",
+    "floor": 21,
+    "status": "SOLD",
+    "listPrice": 33280,
+    "actualPrice": 32079
+  },
+  {
+    "id": "house_build_proj_001_2_2102",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2102",
+    "floor": 21,
+    "status": "LOCKED",
+    "listPrice": 33280
+  },
+  {
+    "id": "house_build_proj_001_2_2201",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2201",
+    "floor": 22,
+    "status": "AVAILABLE",
+    "listPrice": 31987
+  },
+  {
+    "id": "house_build_proj_001_2_2202",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2202",
+    "floor": 22,
+    "status": "SUBSCRIBED",
+    "listPrice": 45933
+  },
+  {
+    "id": "house_build_proj_001_2_2301",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2301",
+    "floor": 23,
+    "status": "AVAILABLE",
+    "listPrice": 39656
+  },
+  {
+    "id": "house_build_proj_001_2_2302",
+    "buildingId": "build_proj_001_2",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2302",
+    "floor": 23,
+    "status": "AVAILABLE",
+    "listPrice": 32077
+  },
+  {
+    "id": "house_build_proj_001_3_0101",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0101",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 37201,
+    "actualPrice": 36585
+  },
+  {
+    "id": "house_build_proj_001_3_0102",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0102",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 43211,
+    "actualPrice": 40515
+  },
+  {
+    "id": "house_build_proj_001_3_0103",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0103",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 37201,
+    "actualPrice": 36332
+  },
+  {
+    "id": "house_build_proj_001_3_0104",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0104",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 43211,
+    "actualPrice": 39168
+  },
+  {
+    "id": "house_build_proj_001_3_0201",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0201",
+    "floor": 2,
+    "status": "SOLD",
+    "listPrice": 31490,
+    "actualPrice": 30553
+  },
+  {
+    "id": "house_build_proj_001_3_0202",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0202",
+    "floor": 2,
+    "status": "SUBSCRIBED",
+    "listPrice": 30181
+  },
+  {
+    "id": "house_build_proj_001_3_0203",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0203",
+    "floor": 2,
+    "status": "SOLD",
+    "listPrice": 43341,
+    "actualPrice": 41769
+  },
+  {
+    "id": "house_build_proj_001_3_0204",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0204",
+    "floor": 2,
+    "status": "AVAILABLE",
+    "listPrice": 43341
+  },
+  {
+    "id": "house_build_proj_001_3_0301",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0301",
+    "floor": 3,
+    "status": "SOLD",
+    "listPrice": 30272,
+    "actualPrice": 29553
+  },
+  {
+    "id": "house_build_proj_001_3_0302",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0302",
+    "floor": 3,
+    "status": "AVAILABLE",
+    "listPrice": 30272
+  },
+  {
+    "id": "house_build_proj_001_3_0303",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0303",
+    "floor": 3,
+    "status": "AVAILABLE",
+    "listPrice": 30272
+  },
+  {
+    "id": "house_build_proj_001_3_0304",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0304",
+    "floor": 3,
+    "status": "SOLD",
+    "listPrice": 43470,
+    "actualPrice": 40581
+  },
+  {
+    "id": "house_build_proj_001_3_0401",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0401",
+    "floor": 4,
+    "status": "SOLD",
+    "listPrice": 43600,
+    "actualPrice": 40149
+  },
+  {
+    "id": "house_build_proj_001_3_0402",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0402",
+    "floor": 4,
+    "status": "SOLD",
+    "listPrice": 43600,
+    "actualPrice": 43128
+  },
+  {
+    "id": "house_build_proj_001_3_0403",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0403",
+    "floor": 4,
+    "status": "SOLD",
+    "listPrice": 43600,
+    "actualPrice": 39405
+  },
+  {
+    "id": "house_build_proj_001_3_0404",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0404",
+    "floor": 4,
+    "status": "SOLD",
+    "listPrice": 30362,
+    "actualPrice": 28582
+  },
+  {
+    "id": "house_build_proj_001_3_0501",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0501",
+    "floor": 5,
+    "status": "SOLD",
+    "listPrice": 31773,
+    "actualPrice": 29120
+  },
+  {
+    "id": "house_build_proj_001_3_0502",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0502",
+    "floor": 5,
+    "status": "SUBSCRIBED",
+    "listPrice": 37647
+  },
+  {
+    "id": "house_build_proj_001_3_0503",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0503",
+    "floor": 5,
+    "status": "AVAILABLE",
+    "listPrice": 43730
+  },
+  {
+    "id": "house_build_proj_001_3_0504",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0504",
+    "floor": 5,
+    "status": "SOLD",
+    "listPrice": 37647,
+    "actualPrice": 34140
+  },
+  {
+    "id": "house_build_proj_001_3_0601",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0601",
+    "floor": 6,
+    "status": "SOLD",
+    "listPrice": 43859,
+    "actualPrice": 40203
+  },
+  {
+    "id": "house_build_proj_001_3_0602",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0602",
+    "floor": 6,
+    "status": "SUBSCRIBED",
+    "listPrice": 43859
+  },
+  {
+    "id": "house_build_proj_001_3_0603",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0603",
+    "floor": 6,
+    "status": "SOLD",
+    "listPrice": 43859,
+    "actualPrice": 42305
+  },
+  {
+    "id": "house_build_proj_001_3_0604",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0604",
+    "floor": 6,
+    "status": "AVAILABLE",
+    "listPrice": 43859
+  },
+  {
+    "id": "house_build_proj_001_3_0701",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0701",
+    "floor": 7,
+    "status": "SUBSCRIBED",
+    "listPrice": 43989
+  },
+  {
+    "id": "house_build_proj_001_3_0702",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0702",
+    "floor": 7,
+    "status": "SOLD",
+    "listPrice": 31961,
+    "actualPrice": 29997
+  },
+  {
+    "id": "house_build_proj_001_3_0703",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0703",
+    "floor": 7,
+    "status": "SOLD",
+    "listPrice": 31961,
+    "actualPrice": 31055
+  },
+  {
+    "id": "house_build_proj_001_3_0704",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0704",
+    "floor": 7,
+    "status": "AVAILABLE",
+    "listPrice": 30633
+  },
+  {
+    "id": "house_build_proj_001_3_0801",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0801",
+    "floor": 8,
+    "status": "SOLD",
+    "listPrice": 37982,
+    "actualPrice": 37422
+  },
+  {
+    "id": "house_build_proj_001_3_0802",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0802",
+    "floor": 8,
+    "status": "SOLD",
+    "listPrice": 37982,
+    "actualPrice": 36352
+  },
+  {
+    "id": "house_build_proj_001_3_0803",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0803",
+    "floor": 8,
+    "status": "SOLD",
+    "listPrice": 30723,
+    "actualPrice": 29884
+  },
+  {
+    "id": "house_build_proj_001_3_0804",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0804",
+    "floor": 8,
+    "status": "AVAILABLE",
+    "listPrice": 30723
+  },
+  {
+    "id": "house_build_proj_001_3_0901",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0901",
+    "floor": 9,
+    "status": "AVAILABLE",
+    "listPrice": 32150
+  },
+  {
+    "id": "house_build_proj_001_3_0902",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0902",
+    "floor": 9,
+    "status": "SOLD",
+    "listPrice": 30813,
+    "actualPrice": 27916
+  },
+  {
+    "id": "house_build_proj_001_3_0903",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0903",
+    "floor": 9,
+    "status": "SOLD",
+    "listPrice": 32150,
+    "actualPrice": 31045
+  },
+  {
+    "id": "house_build_proj_001_3_0904",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0904",
+    "floor": 9,
+    "status": "SOLD",
+    "listPrice": 38094,
+    "actualPrice": 35077
+  },
+  {
+    "id": "house_build_proj_001_3_1001",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1001",
+    "floor": 10,
+    "status": "SOLD",
+    "listPrice": 30903,
+    "actualPrice": 28437
+  },
+  {
+    "id": "house_build_proj_001_3_1002",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1002",
+    "floor": 10,
+    "status": "AVAILABLE",
+    "listPrice": 32244
+  },
+  {
+    "id": "house_build_proj_001_3_1003",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1003",
+    "floor": 10,
+    "status": "SOLD",
+    "listPrice": 44378,
+    "actualPrice": 43679
+  },
+  {
+    "id": "house_build_proj_001_3_1004",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1004",
+    "floor": 10,
+    "status": "SOLD",
+    "listPrice": 38205,
+    "actualPrice": 36337
+  },
+  {
+    "id": "house_build_proj_001_3_1101",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1101",
+    "floor": 11,
+    "status": "SOLD",
+    "listPrice": 30994,
+    "actualPrice": 28744
+  },
+  {
+    "id": "house_build_proj_001_3_1102",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1102",
+    "floor": 11,
+    "status": "SOLD",
+    "listPrice": 30994,
+    "actualPrice": 28634
+  },
+  {
+    "id": "house_build_proj_001_3_1103",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1103",
+    "floor": 11,
+    "status": "AVAILABLE",
+    "listPrice": 30994
+  },
+  {
+    "id": "house_build_proj_001_3_1104",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1104",
+    "floor": 11,
+    "status": "AVAILABLE",
+    "listPrice": 32338
+  },
+  {
+    "id": "house_build_proj_001_3_1201",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1201",
+    "floor": 12,
+    "status": "AVAILABLE",
+    "listPrice": 44637
+  },
+  {
+    "id": "house_build_proj_001_3_1202",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1202",
+    "floor": 12,
+    "status": "SOLD",
+    "listPrice": 31084,
+    "actualPrice": 30102
+  },
+  {
+    "id": "house_build_proj_001_3_1203",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1203",
+    "floor": 12,
+    "status": "SOLD",
+    "listPrice": 38429,
+    "actualPrice": 35994
+  },
+  {
+    "id": "house_build_proj_001_3_1204",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1204",
+    "floor": 12,
+    "status": "AVAILABLE",
+    "listPrice": 44637
+  },
+  {
+    "id": "house_build_proj_001_3_1301",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1301",
+    "floor": 13,
+    "status": "SOLD",
+    "listPrice": 31174,
+    "actualPrice": 29090
+  },
+  {
+    "id": "house_build_proj_001_3_1302",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1302",
+    "floor": 13,
+    "status": "SOLD",
+    "listPrice": 31174,
+    "actualPrice": 29420
+  },
+  {
+    "id": "house_build_proj_001_3_1303",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1303",
+    "floor": 13,
+    "status": "SOLD",
+    "listPrice": 38540,
+    "actualPrice": 36100
+  },
+  {
+    "id": "house_build_proj_001_3_1304",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1304",
+    "floor": 13,
+    "status": "SOLD",
+    "listPrice": 31174,
+    "actualPrice": 29464
+  },
+  {
+    "id": "house_build_proj_001_3_1401",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1401",
+    "floor": 14,
+    "status": "SOLD",
+    "listPrice": 44896,
+    "actualPrice": 42135
+  },
+  {
+    "id": "house_build_proj_001_3_1402",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1402",
+    "floor": 14,
+    "status": "SOLD",
+    "listPrice": 44896,
+    "actualPrice": 42293
+  },
+  {
+    "id": "house_build_proj_001_3_1403",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1403",
+    "floor": 14,
+    "status": "AVAILABLE",
+    "listPrice": 44896
+  },
+  {
+    "id": "house_build_proj_001_3_1404",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1404",
+    "floor": 14,
+    "status": "SOLD",
+    "listPrice": 31265,
+    "actualPrice": 28709
+  },
+  {
+    "id": "house_build_proj_001_3_1501",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1501",
+    "floor": 15,
+    "status": "SOLD",
+    "listPrice": 38763,
+    "actualPrice": 36220
+  },
+  {
+    "id": "house_build_proj_001_3_1502",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1502",
+    "floor": 15,
+    "status": "SOLD",
+    "listPrice": 32715,
+    "actualPrice": 29986
+  },
+  {
+    "id": "house_build_proj_001_3_1503",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1503",
+    "floor": 15,
+    "status": "SOLD",
+    "listPrice": 45026,
+    "actualPrice": 42654
+  },
+  {
+    "id": "house_build_proj_001_3_1504",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1504",
+    "floor": 15,
+    "status": "SOLD",
+    "listPrice": 32715,
+    "actualPrice": 29920
+  },
+  {
+    "id": "house_build_proj_001_3_1601",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1601",
+    "floor": 16,
+    "status": "SOLD",
+    "listPrice": 31445,
+    "actualPrice": 30261
+  },
+  {
+    "id": "house_build_proj_001_3_1602",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1602",
+    "floor": 16,
+    "status": "SOLD",
+    "listPrice": 31445,
+    "actualPrice": 29803
+  },
+  {
+    "id": "house_build_proj_001_3_1603",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1603",
+    "floor": 16,
+    "status": "AVAILABLE",
+    "listPrice": 45155
+  },
+  {
+    "id": "house_build_proj_001_3_1604",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1604",
+    "floor": 16,
+    "status": "SOLD",
+    "listPrice": 38875,
+    "actualPrice": 36014
+  },
+  {
+    "id": "house_build_proj_001_3_1701",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1701",
+    "floor": 17,
+    "status": "SOLD",
+    "listPrice": 32903,
+    "actualPrice": 32541
+  },
+  {
+    "id": "house_build_proj_001_3_1702",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1702",
+    "floor": 17,
+    "status": "SOLD",
+    "listPrice": 32903,
+    "actualPrice": 30366
+  },
+  {
+    "id": "house_build_proj_001_3_1703",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1703",
+    "floor": 17,
+    "status": "SOLD",
+    "listPrice": 31535,
+    "actualPrice": 29462
+  },
+  {
+    "id": "house_build_proj_001_3_1704",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1704",
+    "floor": 17,
+    "status": "SOLD",
+    "listPrice": 38987,
+    "actualPrice": 37791
+  },
+  {
+    "id": "house_build_proj_001_3_1801",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1801",
+    "floor": 18,
+    "status": "AVAILABLE",
+    "listPrice": 32997
+  },
+  {
+    "id": "house_build_proj_001_3_1802",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1802",
+    "floor": 18,
+    "status": "SOLD",
+    "listPrice": 45415,
+    "actualPrice": 42478
+  },
+  {
+    "id": "house_build_proj_001_3_1803",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1803",
+    "floor": 18,
+    "status": "SOLD",
+    "listPrice": 45415,
+    "actualPrice": 41841
+  },
+  {
+    "id": "house_build_proj_001_3_1804",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1804",
+    "floor": 18,
+    "status": "LOCKED",
+    "listPrice": 32997
+  },
+  {
+    "id": "house_build_proj_001_3_1901",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1901",
+    "floor": 19,
+    "status": "SOLD",
+    "listPrice": 45544,
+    "actualPrice": 42293
+  },
+  {
+    "id": "house_build_proj_001_3_1902",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1902",
+    "floor": 19,
+    "status": "SOLD",
+    "listPrice": 33091,
+    "actualPrice": 31596
+  },
+  {
+    "id": "house_build_proj_001_3_1903",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1903",
+    "floor": 19,
+    "status": "AVAILABLE",
+    "listPrice": 39210
+  },
+  {
+    "id": "house_build_proj_001_3_1904",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1904",
+    "floor": 19,
+    "status": "SOLD",
+    "listPrice": 31716,
+    "actualPrice": 30781
+  },
+  {
+    "id": "house_build_proj_001_3_2001",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2001",
+    "floor": 20,
+    "status": "SUBSCRIBED",
+    "listPrice": 33186
+  },
+  {
+    "id": "house_build_proj_001_3_2002",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2002",
+    "floor": 20,
+    "status": "AVAILABLE",
+    "listPrice": 33186
+  },
+  {
+    "id": "house_build_proj_001_3_2003",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2003",
+    "floor": 20,
+    "status": "SOLD",
+    "listPrice": 39321,
+    "actualPrice": 36708
+  },
+  {
+    "id": "house_build_proj_001_3_2004",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2004",
+    "floor": 20,
+    "status": "SOLD",
+    "listPrice": 45674,
+    "actualPrice": 43001
+  },
+  {
+    "id": "house_build_proj_001_3_2101",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2101",
+    "floor": 21,
+    "status": "AVAILABLE",
+    "listPrice": 45804
+  },
+  {
+    "id": "house_build_proj_001_3_2102",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2102",
+    "floor": 21,
+    "status": "SOLD",
+    "listPrice": 39433,
+    "actualPrice": 37853
+  },
+  {
+    "id": "house_build_proj_001_3_2103",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2103",
+    "floor": 21,
+    "status": "SOLD",
+    "listPrice": 31896,
+    "actualPrice": 29210
+  },
+  {
+    "id": "house_build_proj_001_3_2104",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2104",
+    "floor": 21,
+    "status": "AVAILABLE",
+    "listPrice": 39433
+  },
+  {
+    "id": "house_build_proj_001_3_2201",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2201",
+    "floor": 22,
+    "status": "AVAILABLE",
+    "listPrice": 33374
+  },
+  {
+    "id": "house_build_proj_001_3_2202",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2202",
+    "floor": 22,
+    "status": "LOCKED",
+    "listPrice": 31987
+  },
+  {
+    "id": "house_build_proj_001_3_2203",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2203",
+    "floor": 22,
+    "status": "SOLD",
+    "listPrice": 39545,
+    "actualPrice": 36211
+  },
+  {
+    "id": "house_build_proj_001_3_2204",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2204",
+    "floor": 22,
+    "status": "SOLD",
+    "listPrice": 33374,
+    "actualPrice": 32663
+  },
+  {
+    "id": "house_build_proj_001_3_2301",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2301",
+    "floor": 23,
+    "status": "AVAILABLE",
+    "listPrice": 46063
+  },
+  {
+    "id": "house_build_proj_001_3_2302",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2302",
+    "floor": 23,
+    "status": "SOLD",
+    "listPrice": 39656,
+    "actualPrice": 35719
+  },
+  {
+    "id": "house_build_proj_001_3_2303",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2303",
+    "floor": 23,
+    "status": "SOLD",
+    "listPrice": 32077,
+    "actualPrice": 31568
+  },
+  {
+    "id": "house_build_proj_001_3_2304",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2304",
+    "floor": 23,
+    "status": "SOLD",
+    "listPrice": 33468,
+    "actualPrice": 31890
+  },
+  {
+    "id": "house_build_proj_001_3_2401",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2401",
+    "floor": 24,
+    "status": "SOLD",
+    "listPrice": 39768,
+    "actualPrice": 38440
+  },
+  {
+    "id": "house_build_proj_001_3_2402",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2402",
+    "floor": 24,
+    "status": "SOLD",
+    "listPrice": 46193,
+    "actualPrice": 42869
+  },
+  {
+    "id": "house_build_proj_001_3_2403",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2403",
+    "floor": 24,
+    "status": "SOLD",
+    "listPrice": 33562,
+    "actualPrice": 31129
+  },
+  {
+    "id": "house_build_proj_001_3_2404",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2404",
+    "floor": 24,
+    "status": "LOCKED",
+    "listPrice": 33562
+  },
+  {
+    "id": "house_build_proj_001_3_2501",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2501",
+    "floor": 25,
+    "status": "AVAILABLE",
+    "listPrice": 46322
+  },
+  {
+    "id": "house_build_proj_001_3_2502",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2502",
+    "floor": 25,
+    "status": "LOCKED",
+    "listPrice": 33657
+  },
+  {
+    "id": "house_build_proj_001_3_2503",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2503",
+    "floor": 25,
+    "status": "SUBSCRIBED",
+    "listPrice": 39879
+  },
+  {
+    "id": "house_build_proj_001_3_2504",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2504",
+    "floor": 25,
+    "status": "SOLD",
+    "listPrice": 39879,
+    "actualPrice": 38746
+  },
+  {
+    "id": "house_build_proj_001_3_2601",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2601",
+    "floor": 26,
+    "status": "SOLD",
+    "listPrice": 39991,
+    "actualPrice": 38235
+  },
+  {
+    "id": "house_build_proj_001_3_2602",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2602",
+    "floor": 26,
+    "status": "SOLD",
+    "listPrice": 46452,
+    "actualPrice": 42242
+  },
+  {
+    "id": "house_build_proj_001_3_2603",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2603",
+    "floor": 26,
+    "status": "LOCKED",
+    "listPrice": 32348
+  },
+  {
+    "id": "house_build_proj_001_3_2604",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2604",
+    "floor": 26,
+    "status": "AVAILABLE",
+    "listPrice": 46452
+  },
+  {
+    "id": "house_build_proj_001_3_2701",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2701",
+    "floor": 27,
+    "status": "SOLD",
+    "listPrice": 32438,
+    "actualPrice": 30503
+  },
+  {
+    "id": "house_build_proj_001_3_2702",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2702",
+    "floor": 27,
+    "status": "AVAILABLE",
+    "listPrice": 33845
+  },
+  {
+    "id": "house_build_proj_001_3_2703",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2703",
+    "floor": 27,
+    "status": "SOLD",
+    "listPrice": 32438,
+    "actualPrice": 31639
+  },
+  {
+    "id": "house_build_proj_001_3_2704",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2704",
+    "floor": 27,
+    "status": "SOLD",
+    "listPrice": 46581,
+    "actualPrice": 44316
+  },
+  {
+    "id": "house_build_proj_001_3_2801",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2801",
+    "floor": 28,
+    "status": "SOLD",
+    "listPrice": 46711,
+    "actualPrice": 45568
+  },
+  {
+    "id": "house_build_proj_001_3_2802",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2802",
+    "floor": 28,
+    "status": "SOLD",
+    "listPrice": 40214,
+    "actualPrice": 39104
+  },
+  {
+    "id": "house_build_proj_001_3_2803",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2803",
+    "floor": 28,
+    "status": "SOLD",
+    "listPrice": 40214,
+    "actualPrice": 39192
+  },
+  {
+    "id": "house_build_proj_001_3_2804",
+    "buildingId": "build_proj_001_3",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2804",
+    "floor": 28,
+    "status": "LOCKED",
+    "listPrice": 46711
+  },
+  {
+    "id": "house_build_proj_001_4_0101",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0101",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 37201,
+    "actualPrice": 35234
+  },
+  {
+    "id": "house_build_proj_001_4_0102",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0102",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 30091,
+    "actualPrice": 27439
+  },
+  {
+    "id": "house_build_proj_001_4_0103",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0103",
+    "floor": 1,
+    "status": "LOCKED",
+    "listPrice": 37201
+  },
+  {
+    "id": "house_build_proj_001_4_0201",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0201",
+    "floor": 2,
+    "status": "SOLD",
+    "listPrice": 30181,
+    "actualPrice": 29664
+  },
+  {
+    "id": "house_build_proj_001_4_0202",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0202",
+    "floor": 2,
+    "status": "AVAILABLE",
+    "listPrice": 31490
+  },
+  {
+    "id": "house_build_proj_001_4_0203",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0203",
+    "floor": 2,
+    "status": "LOCKED",
+    "listPrice": 43341
+  },
+  {
+    "id": "house_build_proj_001_4_0301",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0301",
+    "floor": 3,
+    "status": "SOLD",
+    "listPrice": 31584,
+    "actualPrice": 30400
+  },
+  {
+    "id": "house_build_proj_001_4_0302",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0302",
+    "floor": 3,
+    "status": "LOCKED",
+    "listPrice": 43470
+  },
+  {
+    "id": "house_build_proj_001_4_0303",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0303",
+    "floor": 3,
+    "status": "AVAILABLE",
+    "listPrice": 31584
+  },
+  {
+    "id": "house_build_proj_001_4_0401",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0401",
+    "floor": 4,
+    "status": "SOLD",
+    "listPrice": 43600,
+    "actualPrice": 40489
+  },
+  {
+    "id": "house_build_proj_001_4_0402",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0402",
+    "floor": 4,
+    "status": "AVAILABLE",
+    "listPrice": 30362
+  },
+  {
+    "id": "house_build_proj_001_4_0403",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0403",
+    "floor": 4,
+    "status": "SOLD",
+    "listPrice": 31679,
+    "actualPrice": 31005
+  },
+  {
+    "id": "house_build_proj_001_4_0501",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0501",
+    "floor": 5,
+    "status": "AVAILABLE",
+    "listPrice": 30452
+  },
+  {
+    "id": "house_build_proj_001_4_0502",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0502",
+    "floor": 5,
+    "status": "SOLD",
+    "listPrice": 30452,
+    "actualPrice": 29650
+  },
+  {
+    "id": "house_build_proj_001_4_0503",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0503",
+    "floor": 5,
+    "status": "AVAILABLE",
+    "listPrice": 37647
+  },
+  {
+    "id": "house_build_proj_001_4_0601",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0601",
+    "floor": 6,
+    "status": "LOCKED",
+    "listPrice": 37759
+  },
+  {
+    "id": "house_build_proj_001_4_0602",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0602",
+    "floor": 6,
+    "status": "LOCKED",
+    "listPrice": 43859
+  },
+  {
+    "id": "house_build_proj_001_4_0603",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0603",
+    "floor": 6,
+    "status": "SOLD",
+    "listPrice": 30542,
+    "actualPrice": 28387
+  },
+  {
+    "id": "house_build_proj_001_4_0701",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0701",
+    "floor": 7,
+    "status": "SOLD",
+    "listPrice": 37871,
+    "actualPrice": 34471
+  },
+  {
+    "id": "house_build_proj_001_4_0702",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0702",
+    "floor": 7,
+    "status": "SOLD",
+    "listPrice": 43989,
+    "actualPrice": 42632
+  },
+  {
+    "id": "house_build_proj_001_4_0703",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0703",
+    "floor": 7,
+    "status": "LOCKED",
+    "listPrice": 30633
+  },
+  {
+    "id": "house_build_proj_001_4_0801",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0801",
+    "floor": 8,
+    "status": "SOLD",
+    "listPrice": 30723,
+    "actualPrice": 30107
+  },
+  {
+    "id": "house_build_proj_001_4_0802",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0802",
+    "floor": 8,
+    "status": "SOLD",
+    "listPrice": 32055,
+    "actualPrice": 31503
+  },
+  {
+    "id": "house_build_proj_001_4_0803",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0803",
+    "floor": 8,
+    "status": "AVAILABLE",
+    "listPrice": 37982
+  },
+  {
+    "id": "house_build_proj_001_4_0901",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0901",
+    "floor": 9,
+    "status": "AVAILABLE",
+    "listPrice": 44248
+  },
+  {
+    "id": "house_build_proj_001_4_0902",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0902",
+    "floor": 9,
+    "status": "SOLD",
+    "listPrice": 38094,
+    "actualPrice": 34919
+  },
+  {
+    "id": "house_build_proj_001_4_0903",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0903",
+    "floor": 9,
+    "status": "LOCKED",
+    "listPrice": 38094
+  },
+  {
+    "id": "house_build_proj_001_4_1001",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1001",
+    "floor": 10,
+    "status": "SOLD",
+    "listPrice": 32244,
+    "actualPrice": 29596
+  },
+  {
+    "id": "house_build_proj_001_4_1002",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1002",
+    "floor": 10,
+    "status": "SOLD",
+    "listPrice": 30903,
+    "actualPrice": 29950
+  },
+  {
+    "id": "house_build_proj_001_4_1003",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1003",
+    "floor": 10,
+    "status": "AVAILABLE",
+    "listPrice": 32244
+  },
+  {
+    "id": "house_build_proj_001_4_1101",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1101",
+    "floor": 11,
+    "status": "SOLD",
+    "listPrice": 44507,
+    "actualPrice": 40239
+  },
+  {
+    "id": "house_build_proj_001_4_1102",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1102",
+    "floor": 11,
+    "status": "AVAILABLE",
+    "listPrice": 30994
+  },
+  {
+    "id": "house_build_proj_001_4_1103",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1103",
+    "floor": 11,
+    "status": "AVAILABLE",
+    "listPrice": 32338
+  },
+  {
+    "id": "house_build_proj_001_4_1201",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1201",
+    "floor": 12,
+    "status": "LOCKED",
+    "listPrice": 38429
+  },
+  {
+    "id": "house_build_proj_001_4_1202",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1202",
+    "floor": 12,
+    "status": "LOCKED",
+    "listPrice": 32432
+  },
+  {
+    "id": "house_build_proj_001_4_1203",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1203",
+    "floor": 12,
+    "status": "SUBSCRIBED",
+    "listPrice": 38429
+  },
+  {
+    "id": "house_build_proj_001_4_1301",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1301",
+    "floor": 13,
+    "status": "SOLD",
+    "listPrice": 32526,
+    "actualPrice": 31145
+  },
+  {
+    "id": "house_build_proj_001_4_1302",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1302",
+    "floor": 13,
+    "status": "AVAILABLE",
+    "listPrice": 38540
+  },
+  {
+    "id": "house_build_proj_001_4_1303",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1303",
+    "floor": 13,
+    "status": "SOLD",
+    "listPrice": 32526,
+    "actualPrice": 30141
+  },
+  {
+    "id": "house_build_proj_001_4_1401",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1401",
+    "floor": 14,
+    "status": "SOLD",
+    "listPrice": 44896,
+    "actualPrice": 41272
+  },
+  {
+    "id": "house_build_proj_001_4_1402",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1402",
+    "floor": 14,
+    "status": "LOCKED",
+    "listPrice": 38652
+  },
+  {
+    "id": "house_build_proj_001_4_1403",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1403",
+    "floor": 14,
+    "status": "SUBSCRIBED",
+    "listPrice": 44896
+  },
+  {
+    "id": "house_build_proj_001_4_1501",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1501",
+    "floor": 15,
+    "status": "SOLD",
+    "listPrice": 32715,
+    "actualPrice": 30750
+  },
+  {
+    "id": "house_build_proj_001_4_1502",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1502",
+    "floor": 15,
+    "status": "SOLD",
+    "listPrice": 45026,
+    "actualPrice": 44268
+  },
+  {
+    "id": "house_build_proj_001_4_1503",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1503",
+    "floor": 15,
+    "status": "LOCKED",
+    "listPrice": 45026
+  },
+  {
+    "id": "house_build_proj_001_4_1601",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1601",
+    "floor": 16,
+    "status": "SOLD",
+    "listPrice": 38875,
+    "actualPrice": 38322
+  },
+  {
+    "id": "house_build_proj_001_4_1602",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1602",
+    "floor": 16,
+    "status": "SOLD",
+    "listPrice": 31445,
+    "actualPrice": 31029
+  },
+  {
+    "id": "house_build_proj_001_4_1603",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1603",
+    "floor": 16,
+    "status": "SOLD",
+    "listPrice": 32809,
+    "actualPrice": 31783
+  },
+  {
+    "id": "house_build_proj_001_4_1701",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1701",
+    "floor": 17,
+    "status": "SUBSCRIBED",
+    "listPrice": 32903
+  },
+  {
+    "id": "house_build_proj_001_4_1702",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1702",
+    "floor": 17,
+    "status": "LOCKED",
+    "listPrice": 45285
+  },
+  {
+    "id": "house_build_proj_001_4_1703",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1703",
+    "floor": 17,
+    "status": "SOLD",
+    "listPrice": 32903,
+    "actualPrice": 29812
+  },
+  {
+    "id": "house_build_proj_001_4_1801",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1801",
+    "floor": 18,
+    "status": "SOLD",
+    "listPrice": 31626,
+    "actualPrice": 29607
+  },
+  {
+    "id": "house_build_proj_001_4_1802",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1802",
+    "floor": 18,
+    "status": "SOLD",
+    "listPrice": 31626,
+    "actualPrice": 28745
+  },
+  {
+    "id": "house_build_proj_001_4_1803",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1803",
+    "floor": 18,
+    "status": "AVAILABLE",
+    "listPrice": 32997
+  },
+  {
+    "id": "house_build_proj_001_4_1901",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1901",
+    "floor": 19,
+    "status": "SOLD",
+    "listPrice": 39210,
+    "actualPrice": 35503
+  },
+  {
+    "id": "house_build_proj_001_4_1902",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1902",
+    "floor": 19,
+    "status": "SOLD",
+    "listPrice": 39210,
+    "actualPrice": 38672
+  },
+  {
+    "id": "house_build_proj_001_4_1903",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1903",
+    "floor": 19,
+    "status": "SOLD",
+    "listPrice": 33091,
+    "actualPrice": 31270
+  },
+  {
+    "id": "house_build_proj_001_4_2001",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2001",
+    "floor": 20,
+    "status": "SOLD",
+    "listPrice": 33186,
+    "actualPrice": 30744
+  },
+  {
+    "id": "house_build_proj_001_4_2002",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2002",
+    "floor": 20,
+    "status": "SOLD",
+    "listPrice": 39321,
+    "actualPrice": 36026
+  },
+  {
+    "id": "house_build_proj_001_4_2003",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2003",
+    "floor": 20,
+    "status": "SOLD",
+    "listPrice": 31806,
+    "actualPrice": 30478
+  },
+  {
+    "id": "house_build_proj_001_4_2101",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2101",
+    "floor": 21,
+    "status": "SOLD",
+    "listPrice": 31896,
+    "actualPrice": 30642
+  },
+  {
+    "id": "house_build_proj_001_4_2102",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2102",
+    "floor": 21,
+    "status": "LOCKED",
+    "listPrice": 33280
+  },
+  {
+    "id": "house_build_proj_001_4_2103",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2103",
+    "floor": 21,
+    "status": "SOLD",
+    "listPrice": 45804,
+    "actualPrice": 45120
+  },
+  {
+    "id": "house_build_proj_001_4_2201",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2201",
+    "floor": 22,
+    "status": "AVAILABLE",
+    "listPrice": 33374
+  },
+  {
+    "id": "house_build_proj_001_4_2202",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2202",
+    "floor": 22,
+    "status": "AVAILABLE",
+    "listPrice": 39545
+  },
+  {
+    "id": "house_build_proj_001_4_2203",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2203",
+    "floor": 22,
+    "status": "AVAILABLE",
+    "listPrice": 33374
+  },
+  {
+    "id": "house_build_proj_001_4_2301",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2301",
+    "floor": 23,
+    "status": "AVAILABLE",
+    "listPrice": 33468
+  },
+  {
+    "id": "house_build_proj_001_4_2302",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2302",
+    "floor": 23,
+    "status": "SOLD",
+    "listPrice": 39656,
+    "actualPrice": 39170
+  },
+  {
+    "id": "house_build_proj_001_4_2303",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2303",
+    "floor": 23,
+    "status": "SUBSCRIBED",
+    "listPrice": 39656
+  },
+  {
+    "id": "house_build_proj_001_4_2401",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2401",
+    "floor": 24,
+    "status": "AVAILABLE",
+    "listPrice": 46193
+  },
+  {
+    "id": "house_build_proj_001_4_2402",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2402",
+    "floor": 24,
+    "status": "SOLD",
+    "listPrice": 46193,
+    "actualPrice": 44694
+  },
+  {
+    "id": "house_build_proj_001_4_2403",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2403",
+    "floor": 24,
+    "status": "LOCKED",
+    "listPrice": 32167
+  },
+  {
+    "id": "house_build_proj_001_4_2501",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2501",
+    "floor": 25,
+    "status": "AVAILABLE",
+    "listPrice": 33657
+  },
+  {
+    "id": "house_build_proj_001_4_2502",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2502",
+    "floor": 25,
+    "status": "SOLD",
+    "listPrice": 33657,
+    "actualPrice": 31083
+  },
+  {
+    "id": "house_build_proj_001_4_2503",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2503",
+    "floor": 25,
+    "status": "SOLD",
+    "listPrice": 33657,
+    "actualPrice": 32769
+  },
+  {
+    "id": "house_build_proj_001_4_2601",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2601",
+    "floor": 26,
+    "status": "AVAILABLE",
+    "listPrice": 46452
+  },
+  {
+    "id": "house_build_proj_001_4_2602",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2602",
+    "floor": 26,
+    "status": "SOLD",
+    "listPrice": 32348,
+    "actualPrice": 29952
+  },
+  {
+    "id": "house_build_proj_001_4_2603",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2603",
+    "floor": 26,
+    "status": "LOCKED",
+    "listPrice": 39991
+  },
+  {
+    "id": "house_build_proj_001_4_2701",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2701",
+    "floor": 27,
+    "status": "SOLD",
+    "listPrice": 46581,
+    "actualPrice": 42639
+  },
+  {
+    "id": "house_build_proj_001_4_2702",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2702",
+    "floor": 27,
+    "status": "SOLD",
+    "listPrice": 32438,
+    "actualPrice": 29435
+  },
+  {
+    "id": "house_build_proj_001_4_2703",
+    "buildingId": "build_proj_001_4",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2703",
+    "floor": 27,
+    "status": "SOLD",
+    "listPrice": 32438,
+    "actualPrice": 32087
+  },
+  {
+    "id": "house_build_proj_001_5_0101",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0101",
+    "floor": 1,
+    "status": "LOCKED",
+    "listPrice": 31396
+  },
+  {
+    "id": "house_build_proj_001_5_0102",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0102",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 31396,
+    "actualPrice": 28826
+  },
+  {
+    "id": "house_build_proj_001_5_0201",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0201",
+    "floor": 2,
+    "status": "SOLD",
+    "listPrice": 37313,
+    "actualPrice": 34747
+  },
+  {
+    "id": "house_build_proj_001_5_0202",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0202",
+    "floor": 2,
+    "status": "AVAILABLE",
+    "listPrice": 43341
+  },
+  {
+    "id": "house_build_proj_001_5_0301",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0301",
+    "floor": 3,
+    "status": "SOLD",
+    "listPrice": 43470,
+    "actualPrice": 40405
+  },
+  {
+    "id": "house_build_proj_001_5_0302",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0302",
+    "floor": 3,
+    "status": "SOLD",
+    "listPrice": 43470,
+    "actualPrice": 40849
+  },
+  {
+    "id": "house_build_proj_001_5_0401",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0401",
+    "floor": 4,
+    "status": "AVAILABLE",
+    "listPrice": 43600
+  },
+  {
+    "id": "house_build_proj_001_5_0402",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0402",
+    "floor": 4,
+    "status": "AVAILABLE",
+    "listPrice": 30362
+  },
+  {
+    "id": "house_build_proj_001_5_0501",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0501",
+    "floor": 5,
+    "status": "AVAILABLE",
+    "listPrice": 37647
+  },
+  {
+    "id": "house_build_proj_001_5_0502",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0502",
+    "floor": 5,
+    "status": "SOLD",
+    "listPrice": 37647,
+    "actualPrice": 34657
+  },
+  {
+    "id": "house_build_proj_001_5_0601",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0601",
+    "floor": 6,
+    "status": "SOLD",
+    "listPrice": 37759,
+    "actualPrice": 35208
+  },
+  {
+    "id": "house_build_proj_001_5_0602",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0602",
+    "floor": 6,
+    "status": "AVAILABLE",
+    "listPrice": 37759
+  },
+  {
+    "id": "house_build_proj_001_5_0701",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0701",
+    "floor": 7,
+    "status": "SOLD",
+    "listPrice": 30633,
+    "actualPrice": 27772
+  },
+  {
+    "id": "house_build_proj_001_5_0702",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "0702",
+    "floor": 7,
+    "status": "LOCKED",
+    "listPrice": 37871
+  },
+  {
+    "id": "house_build_proj_001_5_0801",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "0801",
+    "floor": 8,
+    "status": "SOLD",
+    "listPrice": 44118,
+    "actualPrice": 42697
+  },
+  {
+    "id": "house_build_proj_001_5_0802",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "0802",
+    "floor": 8,
+    "status": "AVAILABLE",
+    "listPrice": 32055
+  },
+  {
+    "id": "house_build_proj_001_5_0901",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0901",
+    "floor": 9,
+    "status": "SOLD",
+    "listPrice": 30813,
+    "actualPrice": 30440
+  },
+  {
+    "id": "house_build_proj_001_5_0902",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "0902",
+    "floor": 9,
+    "status": "SOLD",
+    "listPrice": 30813,
+    "actualPrice": 30449
+  },
+  {
+    "id": "house_build_proj_001_5_1001",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1001",
+    "floor": 10,
+    "status": "AVAILABLE",
+    "listPrice": 32244
+  },
+  {
+    "id": "house_build_proj_001_5_1002",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1002",
+    "floor": 10,
+    "status": "SOLD",
+    "listPrice": 32244,
+    "actualPrice": 30566
+  },
+  {
+    "id": "house_build_proj_001_5_1101",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1101",
+    "floor": 11,
+    "status": "SOLD",
+    "listPrice": 38317,
+    "actualPrice": 36847
+  },
+  {
+    "id": "house_build_proj_001_5_1102",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1102",
+    "floor": 11,
+    "status": "SOLD",
+    "listPrice": 44507,
+    "actualPrice": 42688
+  },
+  {
+    "id": "house_build_proj_001_5_1201",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1201",
+    "floor": 12,
+    "status": "AVAILABLE",
+    "listPrice": 44637
+  },
+  {
+    "id": "house_build_proj_001_5_1202",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1202",
+    "floor": 12,
+    "status": "LOCKED",
+    "listPrice": 44637
+  },
+  {
+    "id": "house_build_proj_001_5_1301",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1301",
+    "floor": 13,
+    "status": "SOLD",
+    "listPrice": 44767,
+    "actualPrice": 40758
+  },
+  {
+    "id": "house_build_proj_001_5_1302",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1302",
+    "floor": 13,
+    "status": "LOCKED",
+    "listPrice": 32526
+  },
+  {
+    "id": "house_build_proj_001_5_1401",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1401",
+    "floor": 14,
+    "status": "SOLD",
+    "listPrice": 32620,
+    "actualPrice": 29364
+  },
+  {
+    "id": "house_build_proj_001_5_1402",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1402",
+    "floor": 14,
+    "status": "LOCKED",
+    "listPrice": 31265
+  },
+  {
+    "id": "house_build_proj_001_5_1501",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1501",
+    "floor": 15,
+    "status": "AVAILABLE",
+    "listPrice": 31355
+  },
+  {
+    "id": "house_build_proj_001_5_1502",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1502",
+    "floor": 15,
+    "status": "SOLD",
+    "listPrice": 45026,
+    "actualPrice": 44566
+  },
+  {
+    "id": "house_build_proj_001_5_1601",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1601",
+    "floor": 16,
+    "status": "AVAILABLE",
+    "listPrice": 38875
+  },
+  {
+    "id": "house_build_proj_001_5_1602",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "1602",
+    "floor": 16,
+    "status": "SOLD",
+    "listPrice": 38875,
+    "actualPrice": 35217
+  },
+  {
+    "id": "house_build_proj_001_5_1701",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1701",
+    "floor": 17,
+    "status": "SOLD",
+    "listPrice": 45285,
+    "actualPrice": 40873
+  },
+  {
+    "id": "house_build_proj_001_5_1702",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1702",
+    "floor": 17,
+    "status": "SOLD",
+    "listPrice": 31535,
+    "actualPrice": 29435
+  },
+  {
+    "id": "house_build_proj_001_5_1801",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1801",
+    "floor": 18,
+    "status": "SOLD",
+    "listPrice": 32997,
+    "actualPrice": 31997
+  },
+  {
+    "id": "house_build_proj_001_5_1802",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "1802",
+    "floor": 18,
+    "status": "AVAILABLE",
+    "listPrice": 45415
+  },
+  {
+    "id": "house_build_proj_001_5_1901",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "1901",
+    "floor": 19,
+    "status": "SOLD",
+    "listPrice": 33091,
+    "actualPrice": 31074
+  },
+  {
+    "id": "house_build_proj_001_5_1902",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "1902",
+    "floor": 19,
+    "status": "AVAILABLE",
+    "listPrice": 31716
+  },
+  {
+    "id": "house_build_proj_001_5_2001",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2001",
+    "floor": 20,
+    "status": "LOCKED",
+    "listPrice": 45674
+  },
+  {
+    "id": "house_build_proj_001_5_2002",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2002",
+    "floor": 20,
+    "status": "SOLD",
+    "listPrice": 31806,
+    "actualPrice": 28879
+  },
+  {
+    "id": "house_build_proj_001_5_2101",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2101",
+    "floor": 21,
+    "status": "SOLD",
+    "listPrice": 39433,
+    "actualPrice": 38230
+  },
+  {
+    "id": "house_build_proj_001_5_2102",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2102",
+    "floor": 21,
+    "status": "SOLD",
+    "listPrice": 33280,
+    "actualPrice": 32564
+  },
+  {
+    "id": "house_build_proj_001_5_2201",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2201",
+    "floor": 22,
+    "status": "AVAILABLE",
+    "listPrice": 39545
+  },
+  {
+    "id": "house_build_proj_001_5_2202",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2202",
+    "floor": 22,
+    "status": "SOLD",
+    "listPrice": 31987,
+    "actualPrice": 29468
+  },
+  {
+    "id": "house_build_proj_001_5_2301",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2301",
+    "floor": 23,
+    "status": "AVAILABLE",
+    "listPrice": 46063
+  },
+  {
+    "id": "house_build_proj_001_5_2302",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2302",
+    "floor": 23,
+    "status": "SOLD",
+    "listPrice": 46063,
+    "actualPrice": 42912
+  },
+  {
+    "id": "house_build_proj_001_5_2401",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2401",
+    "floor": 24,
+    "status": "SOLD",
+    "listPrice": 32167,
+    "actualPrice": 31565
+  },
+  {
+    "id": "house_build_proj_001_5_2402",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2402",
+    "floor": 24,
+    "status": "SOLD",
+    "listPrice": 32167,
+    "actualPrice": 30126
+  },
+  {
+    "id": "house_build_proj_001_5_2501",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2501",
+    "floor": 25,
+    "status": "LOCKED",
+    "listPrice": 46322
+  },
+  {
+    "id": "house_build_proj_001_5_2502",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_4",
+    "roomNumber": "2502",
+    "floor": 25,
+    "status": "SOLD",
+    "listPrice": 46322,
+    "actualPrice": 42323
+  },
+  {
+    "id": "house_build_proj_001_5_2601",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2601",
+    "floor": 26,
+    "status": "LOCKED",
+    "listPrice": 32348
+  },
+  {
+    "id": "house_build_proj_001_5_2602",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2602",
+    "floor": 26,
+    "status": "SOLD",
+    "listPrice": 39991,
+    "actualPrice": 39190
+  },
+  {
+    "id": "house_build_proj_001_5_2701",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_3",
+    "roomNumber": "2701",
+    "floor": 27,
+    "status": "SOLD",
+    "listPrice": 40103,
+    "actualPrice": 38322
+  },
+  {
+    "id": "house_build_proj_001_5_2702",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2702",
+    "floor": 27,
+    "status": "LOCKED",
+    "listPrice": 32438
+  },
+  {
+    "id": "house_build_proj_001_5_2801",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_1",
+    "roomNumber": "2801",
+    "floor": 28,
+    "status": "AVAILABLE",
+    "listPrice": 32528
+  },
+  {
+    "id": "house_build_proj_001_5_2802",
+    "buildingId": "build_proj_001_5",
+    "unitTypeId": "ut_proj_001_2",
+    "roomNumber": "2802",
+    "floor": 28,
+    "status": "AVAILABLE",
+    "listPrice": 33939
+  },
+  {
+    "id": "house_build_proj_002_1_0101",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "0101",
+    "floor": 1,
+    "status": "LOCKED",
+    "listPrice": 51295
+  },
+  {
+    "id": "house_build_proj_002_1_0102",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0102",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 36776,
+    "actualPrice": 34909
+  },
+  {
+    "id": "house_build_proj_002_1_0201",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "0201",
+    "floor": 2,
+    "status": "SOLD",
+    "listPrice": 30484,
+    "actualPrice": 29005
+  },
+  {
+    "id": "house_build_proj_002_1_0202",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0202",
+    "floor": 2,
+    "status": "SOLD",
+    "listPrice": 30842,
+    "actualPrice": 27961
+  },
+  {
+    "id": "house_build_proj_002_1_0301",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0301",
+    "floor": 3,
+    "status": "AVAILABLE",
+    "listPrice": 44529
+  },
+  {
+    "id": "house_build_proj_002_1_0302",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0302",
+    "floor": 3,
+    "status": "AVAILABLE",
+    "listPrice": 36997
+  },
+  {
+    "id": "house_build_proj_002_1_0401",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0401",
+    "floor": 4,
+    "status": "SOLD",
+    "listPrice": 31027,
+    "actualPrice": 30122
+  },
+  {
+    "id": "house_build_proj_002_1_0402",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0402",
+    "floor": 4,
+    "status": "SOLD",
+    "listPrice": 44661,
+    "actualPrice": 43031
+  },
+  {
+    "id": "house_build_proj_002_1_0501",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0501",
+    "floor": 5,
+    "status": "SOLD",
+    "listPrice": 31119,
+    "actualPrice": 29870
+  },
+  {
+    "id": "house_build_proj_002_1_0502",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0502",
+    "floor": 5,
+    "status": "AVAILABLE",
+    "listPrice": 44794
+  },
+  {
+    "id": "house_build_proj_002_1_0601",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0601",
+    "floor": 6,
+    "status": "SOLD",
+    "listPrice": 37328,
+    "actualPrice": 33844
+  },
+  {
+    "id": "house_build_proj_002_1_0602",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0602",
+    "floor": 6,
+    "status": "SOLD",
+    "listPrice": 44927,
+    "actualPrice": 43671
+  },
+  {
+    "id": "house_build_proj_002_1_0701",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0701",
+    "floor": 7,
+    "status": "AVAILABLE",
+    "listPrice": 31304
+  },
+  {
+    "id": "house_build_proj_002_1_0702",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0702",
+    "floor": 7,
+    "status": "SOLD",
+    "listPrice": 37438,
+    "actualPrice": 35024
+  },
+  {
+    "id": "house_build_proj_002_1_0801",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0801",
+    "floor": 8,
+    "status": "AVAILABLE",
+    "listPrice": 31396
+  },
+  {
+    "id": "house_build_proj_002_1_0802",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "0802",
+    "floor": 8,
+    "status": "SOLD",
+    "listPrice": 52372,
+    "actualPrice": 49209
+  },
+  {
+    "id": "house_build_proj_002_1_0901",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0901",
+    "floor": 9,
+    "status": "AVAILABLE",
+    "listPrice": 45325
+  },
+  {
+    "id": "house_build_proj_002_1_0902",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "0902",
+    "floor": 9,
+    "status": "LOCKED",
+    "listPrice": 52526
+  },
+  {
+    "id": "house_build_proj_002_1_1001",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1001",
+    "floor": 10,
+    "status": "SOLD",
+    "listPrice": 31214,
+    "actualPrice": 28290
+  },
+  {
+    "id": "house_build_proj_002_1_1002",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "1002",
+    "floor": 10,
+    "status": "AVAILABLE",
+    "listPrice": 37769
+  },
+  {
+    "id": "house_build_proj_002_1_1101",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1101",
+    "floor": 11,
+    "status": "SOLD",
+    "listPrice": 45591,
+    "actualPrice": 44457
+  },
+  {
+    "id": "house_build_proj_002_1_1102",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1102",
+    "floor": 11,
+    "status": "SOLD",
+    "listPrice": 45591,
+    "actualPrice": 43187
+  },
+  {
+    "id": "house_build_proj_002_1_1201",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "1201",
+    "floor": 12,
+    "status": "SOLD",
+    "listPrice": 37990,
+    "actualPrice": 35348
+  },
+  {
+    "id": "house_build_proj_002_1_1202",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "1202",
+    "floor": 12,
+    "status": "SOLD",
+    "listPrice": 37990,
+    "actualPrice": 34884
+  },
+  {
+    "id": "house_build_proj_002_1_1301",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "1301",
+    "floor": 13,
+    "status": "AVAILABLE",
+    "listPrice": 38100
+  },
+  {
+    "id": "house_build_proj_002_1_1302",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1302",
+    "floor": 13,
+    "status": "SOLD",
+    "listPrice": 45856,
+    "actualPrice": 43119
+  },
+  {
+    "id": "house_build_proj_002_1_1401",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "1401",
+    "floor": 14,
+    "status": "SOLD",
+    "listPrice": 38210,
+    "actualPrice": 37623
+  },
+  {
+    "id": "house_build_proj_002_1_1402",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "1402",
+    "floor": 14,
+    "status": "SOLD",
+    "listPrice": 38210,
+    "actualPrice": 37332
+  },
+  {
+    "id": "house_build_proj_002_1_1501",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1501",
+    "floor": 15,
+    "status": "SOLD",
+    "listPrice": 32042,
+    "actualPrice": 29108
+  },
+  {
+    "id": "house_build_proj_002_1_1502",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1502",
+    "floor": 15,
+    "status": "SOLD",
+    "listPrice": 31670,
+    "actualPrice": 31062
+  },
+  {
+    "id": "house_build_proj_002_1_1601",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1601",
+    "floor": 16,
+    "status": "AVAILABLE",
+    "listPrice": 46255
+  },
+  {
+    "id": "house_build_proj_002_1_1602",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "1602",
+    "floor": 16,
+    "status": "SOLD",
+    "listPrice": 38431,
+    "actualPrice": 35526
+  },
+  {
+    "id": "house_build_proj_002_1_1701",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1701",
+    "floor": 17,
+    "status": "LOCKED",
+    "listPrice": 46388
+  },
+  {
+    "id": "house_build_proj_002_1_1702",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1702",
+    "floor": 17,
+    "status": "SOLD",
+    "listPrice": 53757,
+    "actualPrice": 52834
+  },
+  {
+    "id": "house_build_proj_002_1_1801",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1801",
+    "floor": 18,
+    "status": "LOCKED",
+    "listPrice": 53911
+  },
+  {
+    "id": "house_build_proj_002_1_1802",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1802",
+    "floor": 18,
+    "status": "SOLD",
+    "listPrice": 46520,
+    "actualPrice": 43313
+  },
+  {
+    "id": "house_build_proj_002_1_1901",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1901",
+    "floor": 19,
+    "status": "LOCKED",
+    "listPrice": 32411
+  },
+  {
+    "id": "house_build_proj_002_1_1902",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1902",
+    "floor": 19,
+    "status": "AVAILABLE",
+    "listPrice": 54065
+  },
+  {
+    "id": "house_build_proj_002_1_2001",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "2001",
+    "floor": 20,
+    "status": "LOCKED",
+    "listPrice": 54219
+  },
+  {
+    "id": "house_build_proj_002_1_2002",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "2002",
+    "floor": 20,
+    "status": "SOLD",
+    "listPrice": 46786,
+    "actualPrice": 43561
+  },
+  {
+    "id": "house_build_proj_002_1_2101",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "2101",
+    "floor": 21,
+    "status": "SOLD",
+    "listPrice": 54373,
+    "actualPrice": 51362
+  },
+  {
+    "id": "house_build_proj_002_1_2102",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "2102",
+    "floor": 21,
+    "status": "SOLD",
+    "listPrice": 54373,
+    "actualPrice": 52471
+  },
+  {
+    "id": "house_build_proj_002_1_2201",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "2201",
+    "floor": 22,
+    "status": "SOLD",
+    "listPrice": 54527,
+    "actualPrice": 49831
+  },
+  {
+    "id": "house_build_proj_002_1_2202",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "2202",
+    "floor": 22,
+    "status": "SOLD",
+    "listPrice": 47052,
+    "actualPrice": 45482
+  },
+  {
+    "id": "house_build_proj_002_1_2301",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "2301",
+    "floor": 23,
+    "status": "SOLD",
+    "listPrice": 32399,
+    "actualPrice": 30017
+  },
+  {
+    "id": "house_build_proj_002_1_2302",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "2302",
+    "floor": 23,
+    "status": "SOLD",
+    "listPrice": 47184,
+    "actualPrice": 43485
+  },
+  {
+    "id": "house_build_proj_002_1_2401",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "2401",
+    "floor": 24,
+    "status": "SOLD",
+    "listPrice": 39314,
+    "actualPrice": 38772
+  },
+  {
+    "id": "house_build_proj_002_1_2402",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "2402",
+    "floor": 24,
+    "status": "SOLD",
+    "listPrice": 32872,
+    "actualPrice": 31935
+  },
+  {
+    "id": "house_build_proj_002_1_2501",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "2501",
+    "floor": 25,
+    "status": "SOLD",
+    "listPrice": 54988,
+    "actualPrice": 49800
+  },
+  {
+    "id": "house_build_proj_002_1_2502",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "2502",
+    "floor": 25,
+    "status": "SOLD",
+    "listPrice": 47450,
+    "actualPrice": 44904
+  },
+  {
+    "id": "house_build_proj_002_1_2601",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "2601",
+    "floor": 26,
+    "status": "SOLD",
+    "listPrice": 55142,
+    "actualPrice": 54292
+  },
+  {
+    "id": "house_build_proj_002_1_2602",
+    "buildingId": "build_proj_002_1",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "2602",
+    "floor": 26,
+    "status": "SOLD",
+    "listPrice": 33056,
+    "actualPrice": 31950
+  },
+  {
+    "id": "house_build_proj_002_2_0101",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0101",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 30750,
+    "actualPrice": 30294
+  },
+  {
+    "id": "house_build_proj_002_2_0102",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0102",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 44263,
+    "actualPrice": 43081
+  },
+  {
+    "id": "house_build_proj_002_2_0103",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "0103",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 51295,
+    "actualPrice": 47148
+  },
+  {
+    "id": "house_build_proj_002_2_0104",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "0104",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 30393,
+    "actualPrice": 28117
+  },
+  {
+    "id": "house_build_proj_002_2_0201",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0201",
+    "floor": 2,
+    "status": "LOCKED",
+    "listPrice": 44396
+  },
+  {
+    "id": "house_build_proj_002_2_0202",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0202",
+    "floor": 2,
+    "status": "SOLD",
+    "listPrice": 36886,
+    "actualPrice": 35156
+  },
+  {
+    "id": "house_build_proj_002_2_0203",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "0203",
+    "floor": 2,
+    "status": "SOLD",
+    "listPrice": 30484,
+    "actualPrice": 28875
+  },
+  {
+    "id": "house_build_proj_002_2_0204",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "0204",
+    "floor": 2,
+    "status": "SOLD",
+    "listPrice": 51449,
+    "actualPrice": 50514
+  },
+  {
+    "id": "house_build_proj_002_2_0301",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "0301",
+    "floor": 3,
+    "status": "SOLD",
+    "listPrice": 51603,
+    "actualPrice": 48991
+  },
+  {
+    "id": "house_build_proj_002_2_0302",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0302",
+    "floor": 3,
+    "status": "LOCKED",
+    "listPrice": 36997
+  },
+  {
+    "id": "house_build_proj_002_2_0303",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0303",
+    "floor": 3,
+    "status": "SOLD",
+    "listPrice": 36997,
+    "actualPrice": 34406
+  },
+  {
+    "id": "house_build_proj_002_2_0304",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0304",
+    "floor": 3,
+    "status": "AVAILABLE",
+    "listPrice": 44529
+  },
+  {
+    "id": "house_build_proj_002_2_0401",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0401",
+    "floor": 4,
+    "status": "AVAILABLE",
+    "listPrice": 37107
+  },
+  {
+    "id": "house_build_proj_002_2_0402",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0402",
+    "floor": 4,
+    "status": "SUBSCRIBED",
+    "listPrice": 37107
+  },
+  {
+    "id": "house_build_proj_002_2_0403",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "0403",
+    "floor": 4,
+    "status": "AVAILABLE",
+    "listPrice": 51757
+  },
+  {
+    "id": "house_build_proj_002_2_0404",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0404",
+    "floor": 4,
+    "status": "SOLD",
+    "listPrice": 37107,
+    "actualPrice": 35160
+  },
+  {
+    "id": "house_build_proj_002_2_0501",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "0501",
+    "floor": 5,
+    "status": "SOLD",
+    "listPrice": 30758,
+    "actualPrice": 30044
+  },
+  {
+    "id": "house_build_proj_002_2_0502",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0502",
+    "floor": 5,
+    "status": "SOLD",
+    "listPrice": 37217,
+    "actualPrice": 35007
+  },
+  {
+    "id": "house_build_proj_002_2_0503",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "0503",
+    "floor": 5,
+    "status": "SOLD",
+    "listPrice": 30758,
+    "actualPrice": 29528
+  },
+  {
+    "id": "house_build_proj_002_2_0504",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0504",
+    "floor": 5,
+    "status": "SOLD",
+    "listPrice": 31119,
+    "actualPrice": 29211
+  },
+  {
+    "id": "house_build_proj_002_2_0601",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0601",
+    "floor": 6,
+    "status": "SOLD",
+    "listPrice": 44927,
+    "actualPrice": 40536
+  },
+  {
+    "id": "house_build_proj_002_2_0602",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0602",
+    "floor": 6,
+    "status": "SOLD",
+    "listPrice": 31211,
+    "actualPrice": 29582
+  },
+  {
+    "id": "house_build_proj_002_2_0603",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "0603",
+    "floor": 6,
+    "status": "SOLD",
+    "listPrice": 30849,
+    "actualPrice": 29112
+  },
+  {
+    "id": "house_build_proj_002_2_0604",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "0604",
+    "floor": 6,
+    "status": "SOLD",
+    "listPrice": 30849,
+    "actualPrice": 30393
+  },
+  {
+    "id": "house_build_proj_002_2_0701",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0701",
+    "floor": 7,
+    "status": "SOLD",
+    "listPrice": 45060,
+    "actualPrice": 41145
+  },
+  {
+    "id": "house_build_proj_002_2_0702",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0702",
+    "floor": 7,
+    "status": "SOLD",
+    "listPrice": 31304,
+    "actualPrice": 30526
+  },
+  {
+    "id": "house_build_proj_002_2_0703",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0703",
+    "floor": 7,
+    "status": "SOLD",
+    "listPrice": 45060,
+    "actualPrice": 41842
+  },
+  {
+    "id": "house_build_proj_002_2_0704",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "0704",
+    "floor": 7,
+    "status": "SOLD",
+    "listPrice": 30940,
+    "actualPrice": 29893
+  },
+  {
+    "id": "house_build_proj_002_2_0801",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0801",
+    "floor": 8,
+    "status": "SOLD",
+    "listPrice": 45193,
+    "actualPrice": 43904
+  },
+  {
+    "id": "house_build_proj_002_2_0802",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0802",
+    "floor": 8,
+    "status": "SOLD",
+    "listPrice": 37548,
+    "actualPrice": 36805
+  },
+  {
+    "id": "house_build_proj_002_2_0803",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "0803",
+    "floor": 8,
+    "status": "SOLD",
+    "listPrice": 31031,
+    "actualPrice": 29387
+  },
+  {
+    "id": "house_build_proj_002_2_0804",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0804",
+    "floor": 8,
+    "status": "SOLD",
+    "listPrice": 31396,
+    "actualPrice": 28604
+  },
+  {
+    "id": "house_build_proj_002_2_0901",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0901",
+    "floor": 9,
+    "status": "SOLD",
+    "listPrice": 31488,
+    "actualPrice": 30507
+  },
+  {
+    "id": "house_build_proj_002_2_0902",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "0902",
+    "floor": 9,
+    "status": "AVAILABLE",
+    "listPrice": 52526
+  },
+  {
+    "id": "house_build_proj_002_2_0903",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0903",
+    "floor": 9,
+    "status": "AVAILABLE",
+    "listPrice": 45325
+  },
+  {
+    "id": "house_build_proj_002_2_0904",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "0904",
+    "floor": 9,
+    "status": "LOCKED",
+    "listPrice": 31122
+  },
+  {
+    "id": "house_build_proj_002_2_1001",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1001",
+    "floor": 10,
+    "status": "SOLD",
+    "listPrice": 31580,
+    "actualPrice": 29421
+  },
+  {
+    "id": "house_build_proj_002_2_1002",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1002",
+    "floor": 10,
+    "status": "SOLD",
+    "listPrice": 45458,
+    "actualPrice": 41872
+  },
+  {
+    "id": "house_build_proj_002_2_1003",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1003",
+    "floor": 10,
+    "status": "AVAILABLE",
+    "listPrice": 52680
+  },
+  {
+    "id": "house_build_proj_002_2_1004",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1004",
+    "floor": 10,
+    "status": "AVAILABLE",
+    "listPrice": 52680
+  },
+  {
+    "id": "house_build_proj_002_2_1101",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1101",
+    "floor": 11,
+    "status": "LOCKED",
+    "listPrice": 52834
+  },
+  {
+    "id": "house_build_proj_002_2_1102",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1102",
+    "floor": 11,
+    "status": "SOLD",
+    "listPrice": 31305,
+    "actualPrice": 30322
+  },
+  {
+    "id": "house_build_proj_002_2_1103",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1103",
+    "floor": 11,
+    "status": "SOLD",
+    "listPrice": 31305,
+    "actualPrice": 29246
+  },
+  {
+    "id": "house_build_proj_002_2_1104",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1104",
+    "floor": 11,
+    "status": "AVAILABLE",
+    "listPrice": 45591
+  },
+  {
+    "id": "house_build_proj_002_2_1201",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1201",
+    "floor": 12,
+    "status": "LOCKED",
+    "listPrice": 52988
+  },
+  {
+    "id": "house_build_proj_002_2_1202",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1202",
+    "floor": 12,
+    "status": "SOLD",
+    "listPrice": 31396,
+    "actualPrice": 29498
+  },
+  {
+    "id": "house_build_proj_002_2_1203",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1203",
+    "floor": 12,
+    "status": "SOLD",
+    "listPrice": 31396,
+    "actualPrice": 29545
+  },
+  {
+    "id": "house_build_proj_002_2_1204",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1204",
+    "floor": 12,
+    "status": "SOLD",
+    "listPrice": 31765,
+    "actualPrice": 29477
+  },
+  {
+    "id": "house_build_proj_002_2_1301",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1301",
+    "floor": 13,
+    "status": "SOLD",
+    "listPrice": 31857,
+    "actualPrice": 28944
+  },
+  {
+    "id": "house_build_proj_002_2_1302",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1302",
+    "floor": 13,
+    "status": "SOLD",
+    "listPrice": 53142,
+    "actualPrice": 52218
+  },
+  {
+    "id": "house_build_proj_002_2_1303",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1303",
+    "floor": 13,
+    "status": "SOLD",
+    "listPrice": 53142,
+    "actualPrice": 50660
+  },
+  {
+    "id": "house_build_proj_002_2_1304",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1304",
+    "floor": 13,
+    "status": "SOLD",
+    "listPrice": 31487,
+    "actualPrice": 30935
+  },
+  {
+    "id": "house_build_proj_002_2_1401",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1401",
+    "floor": 14,
+    "status": "SOLD",
+    "listPrice": 53296,
+    "actualPrice": 52144
+  },
+  {
+    "id": "house_build_proj_002_2_1402",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "1402",
+    "floor": 14,
+    "status": "LOCKED",
+    "listPrice": 38210
+  },
+  {
+    "id": "house_build_proj_002_2_1403",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1403",
+    "floor": 14,
+    "status": "SOLD",
+    "listPrice": 31949,
+    "actualPrice": 30889
+  },
+  {
+    "id": "house_build_proj_002_2_1404",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1404",
+    "floor": 14,
+    "status": "SOLD",
+    "listPrice": 53296,
+    "actualPrice": 51805
+  },
+  {
+    "id": "house_build_proj_002_2_1501",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1501",
+    "floor": 15,
+    "status": "AVAILABLE",
+    "listPrice": 31670
+  },
+  {
+    "id": "house_build_proj_002_2_1502",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1502",
+    "floor": 15,
+    "status": "SOLD",
+    "listPrice": 32042,
+    "actualPrice": 30060
+  },
+  {
+    "id": "house_build_proj_002_2_1503",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1503",
+    "floor": 15,
+    "status": "AVAILABLE",
+    "listPrice": 31670
+  },
+  {
+    "id": "house_build_proj_002_2_1504",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1504",
+    "floor": 15,
+    "status": "AVAILABLE",
+    "listPrice": 32042
+  },
+  {
+    "id": "house_build_proj_002_2_1601",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1601",
+    "floor": 16,
+    "status": "AVAILABLE",
+    "listPrice": 46255
+  },
+  {
+    "id": "house_build_proj_002_2_1602",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1602",
+    "floor": 16,
+    "status": "SOLD",
+    "listPrice": 53603,
+    "actualPrice": 51669
+  },
+  {
+    "id": "house_build_proj_002_2_1603",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "1603",
+    "floor": 16,
+    "status": "SOLD",
+    "listPrice": 38431,
+    "actualPrice": 37620
+  },
+  {
+    "id": "house_build_proj_002_2_1604",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1604",
+    "floor": 16,
+    "status": "SOLD",
+    "listPrice": 32134,
+    "actualPrice": 30542
+  },
+  {
+    "id": "house_build_proj_002_2_1701",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1701",
+    "floor": 17,
+    "status": "SOLD",
+    "listPrice": 53757,
+    "actualPrice": 50264
+  },
+  {
+    "id": "house_build_proj_002_2_1702",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1702",
+    "floor": 17,
+    "status": "SOLD",
+    "listPrice": 46388,
+    "actualPrice": 43638
+  },
+  {
+    "id": "house_build_proj_002_2_1703",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1703",
+    "floor": 17,
+    "status": "AVAILABLE",
+    "listPrice": 53757
+  },
+  {
+    "id": "house_build_proj_002_2_1704",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1704",
+    "floor": 17,
+    "status": "SOLD",
+    "listPrice": 31852,
+    "actualPrice": 30545
+  },
+  {
+    "id": "house_build_proj_002_2_1801",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1801",
+    "floor": 18,
+    "status": "SOLD",
+    "listPrice": 53911,
+    "actualPrice": 51150
+  },
+  {
+    "id": "house_build_proj_002_2_1802",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1802",
+    "floor": 18,
+    "status": "SOLD",
+    "listPrice": 31943,
+    "actualPrice": 29376
+  },
+  {
+    "id": "house_build_proj_002_2_1803",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1803",
+    "floor": 18,
+    "status": "SOLD",
+    "listPrice": 53911,
+    "actualPrice": 50577
+  },
+  {
+    "id": "house_build_proj_002_2_1804",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "1804",
+    "floor": 18,
+    "status": "SOLD",
+    "listPrice": 38652,
+    "actualPrice": 36593
+  },
+  {
+    "id": "house_build_proj_002_2_1901",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1901",
+    "floor": 19,
+    "status": "SOLD",
+    "listPrice": 32411,
+    "actualPrice": 30239
+  },
+  {
+    "id": "house_build_proj_002_2_1902",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1902",
+    "floor": 19,
+    "status": "SOLD",
+    "listPrice": 32411,
+    "actualPrice": 30430
+  },
+  {
+    "id": "house_build_proj_002_2_1903",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1903",
+    "floor": 19,
+    "status": "SOLD",
+    "listPrice": 54065,
+    "actualPrice": 51786
+  },
+  {
+    "id": "house_build_proj_002_2_1904",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1904",
+    "floor": 19,
+    "status": "LOCKED",
+    "listPrice": 54065
+  },
+  {
+    "id": "house_build_proj_002_2_2001",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "2001",
+    "floor": 20,
+    "status": "SOLD",
+    "listPrice": 32125,
+    "actualPrice": 29113
+  },
+  {
+    "id": "house_build_proj_002_2_2002",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "2002",
+    "floor": 20,
+    "status": "AVAILABLE",
+    "listPrice": 32503
+  },
+  {
+    "id": "house_build_proj_002_2_2003",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "2003",
+    "floor": 20,
+    "status": "SOLD",
+    "listPrice": 38872,
+    "actualPrice": 37463
+  },
+  {
+    "id": "house_build_proj_002_2_2004",
+    "buildingId": "build_proj_002_2",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "2004",
+    "floor": 20,
+    "status": "SUBSCRIBED",
+    "listPrice": 54219
+  },
+  {
+    "id": "house_build_proj_002_3_0101",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0101",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 44263,
+    "actualPrice": 42992
+  },
+  {
+    "id": "house_build_proj_002_3_0102",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0102",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 44263,
+    "actualPrice": 42967
+  },
+  {
+    "id": "house_build_proj_002_3_0103",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "0103",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 51295,
+    "actualPrice": 50285
+  },
+  {
+    "id": "house_build_proj_002_3_0104",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "0104",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 30393,
+    "actualPrice": 27700
+  },
+  {
+    "id": "house_build_proj_002_3_0201",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0201",
+    "floor": 2,
+    "status": "AVAILABLE",
+    "listPrice": 36886
+  },
+  {
+    "id": "house_build_proj_002_3_0202",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0202",
+    "floor": 2,
+    "status": "SOLD",
+    "listPrice": 44396,
+    "actualPrice": 43568
+  },
+  {
+    "id": "house_build_proj_002_3_0203",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0203",
+    "floor": 2,
+    "status": "SOLD",
+    "listPrice": 30842,
+    "actualPrice": 29246
+  },
+  {
+    "id": "house_build_proj_002_3_0204",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "0204",
+    "floor": 2,
+    "status": "SOLD",
+    "listPrice": 51449,
+    "actualPrice": 47655
+  },
+  {
+    "id": "house_build_proj_002_3_0301",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0301",
+    "floor": 3,
+    "status": "SOLD",
+    "listPrice": 44529,
+    "actualPrice": 41369
+  },
+  {
+    "id": "house_build_proj_002_3_0302",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "0302",
+    "floor": 3,
+    "status": "AVAILABLE",
+    "listPrice": 51603
+  },
+  {
+    "id": "house_build_proj_002_3_0303",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "0303",
+    "floor": 3,
+    "status": "SOLD",
+    "listPrice": 51603,
+    "actualPrice": 50958
+  },
+  {
+    "id": "house_build_proj_002_3_0304",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0304",
+    "floor": 3,
+    "status": "SOLD",
+    "listPrice": 44529,
+    "actualPrice": 40126
+  },
+  {
+    "id": "house_build_proj_002_3_0401",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "0401",
+    "floor": 4,
+    "status": "SOLD",
+    "listPrice": 30667,
+    "actualPrice": 29580
+  },
+  {
+    "id": "house_build_proj_002_3_0402",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "0402",
+    "floor": 4,
+    "status": "AVAILABLE",
+    "listPrice": 30667
+  },
+  {
+    "id": "house_build_proj_002_3_0403",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "0403",
+    "floor": 4,
+    "status": "SOLD",
+    "listPrice": 51757,
+    "actualPrice": 47134
+  },
+  {
+    "id": "house_build_proj_002_3_0404",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0404",
+    "floor": 4,
+    "status": "SOLD",
+    "listPrice": 31027,
+    "actualPrice": 29388
+  },
+  {
+    "id": "house_build_proj_002_3_0501",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "0501",
+    "floor": 5,
+    "status": "SOLD",
+    "listPrice": 51911,
+    "actualPrice": 48289
+  },
+  {
+    "id": "house_build_proj_002_3_0502",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "0502",
+    "floor": 5,
+    "status": "SUBSCRIBED",
+    "listPrice": 51911
+  },
+  {
+    "id": "house_build_proj_002_3_0503",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0503",
+    "floor": 5,
+    "status": "AVAILABLE",
+    "listPrice": 44794
+  },
+  {
+    "id": "house_build_proj_002_3_0504",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0504",
+    "floor": 5,
+    "status": "SOLD",
+    "listPrice": 31119,
+    "actualPrice": 28944
+  },
+  {
+    "id": "house_build_proj_002_3_0601",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0601",
+    "floor": 6,
+    "status": "AVAILABLE",
+    "listPrice": 44927
+  },
+  {
+    "id": "house_build_proj_002_3_0602",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0602",
+    "floor": 6,
+    "status": "SOLD",
+    "listPrice": 31211,
+    "actualPrice": 28986
+  },
+  {
+    "id": "house_build_proj_002_3_0603",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0603",
+    "floor": 6,
+    "status": "SUBSCRIBED",
+    "listPrice": 31211
+  },
+  {
+    "id": "house_build_proj_002_3_0604",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0604",
+    "floor": 6,
+    "status": "LOCKED",
+    "listPrice": 37328
+  },
+  {
+    "id": "house_build_proj_002_3_0701",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0701",
+    "floor": 7,
+    "status": "SOLD",
+    "listPrice": 45060,
+    "actualPrice": 44130
+  },
+  {
+    "id": "house_build_proj_002_3_0702",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0702",
+    "floor": 7,
+    "status": "SOLD",
+    "listPrice": 37438,
+    "actualPrice": 36132
+  },
+  {
+    "id": "house_build_proj_002_3_0703",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0703",
+    "floor": 7,
+    "status": "AVAILABLE",
+    "listPrice": 31304
+  },
+  {
+    "id": "house_build_proj_002_3_0704",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "0704",
+    "floor": 7,
+    "status": "SOLD",
+    "listPrice": 52218,
+    "actualPrice": 49222
+  },
+  {
+    "id": "house_build_proj_002_3_0801",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0801",
+    "floor": 8,
+    "status": "SOLD",
+    "listPrice": 45193,
+    "actualPrice": 43709
+  },
+  {
+    "id": "house_build_proj_002_3_0802",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "0802",
+    "floor": 8,
+    "status": "SOLD",
+    "listPrice": 31031,
+    "actualPrice": 29556
+  },
+  {
+    "id": "house_build_proj_002_3_0803",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0803",
+    "floor": 8,
+    "status": "AVAILABLE",
+    "listPrice": 31396
+  },
+  {
+    "id": "house_build_proj_002_3_0804",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0804",
+    "floor": 8,
+    "status": "AVAILABLE",
+    "listPrice": 37548
+  },
+  {
+    "id": "house_build_proj_002_3_0901",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0901",
+    "floor": 9,
+    "status": "SOLD",
+    "listPrice": 45325,
+    "actualPrice": 44397
+  },
+  {
+    "id": "house_build_proj_002_3_0902",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "0902",
+    "floor": 9,
+    "status": "SOLD",
+    "listPrice": 52526,
+    "actualPrice": 50593
+  },
+  {
+    "id": "house_build_proj_002_3_0903",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0903",
+    "floor": 9,
+    "status": "SOLD",
+    "listPrice": 37659,
+    "actualPrice": 36065
+  },
+  {
+    "id": "house_build_proj_002_3_0904",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0904",
+    "floor": 9,
+    "status": "SOLD",
+    "listPrice": 45325,
+    "actualPrice": 42161
+  },
+  {
+    "id": "house_build_proj_002_3_1001",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1001",
+    "floor": 10,
+    "status": "SOLD",
+    "listPrice": 31580,
+    "actualPrice": 30995
+  },
+  {
+    "id": "house_build_proj_002_3_1002",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1002",
+    "floor": 10,
+    "status": "AVAILABLE",
+    "listPrice": 31580
+  },
+  {
+    "id": "house_build_proj_002_3_1003",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "1003",
+    "floor": 10,
+    "status": "AVAILABLE",
+    "listPrice": 37769
+  },
+  {
+    "id": "house_build_proj_002_3_1004",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1004",
+    "floor": 10,
+    "status": "SOLD",
+    "listPrice": 31214,
+    "actualPrice": 30840
+  },
+  {
+    "id": "house_build_proj_002_3_1101",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1101",
+    "floor": 11,
+    "status": "AVAILABLE",
+    "listPrice": 31305
+  },
+  {
+    "id": "house_build_proj_002_3_1102",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1102",
+    "floor": 11,
+    "status": "SOLD",
+    "listPrice": 52834,
+    "actualPrice": 50553
+  },
+  {
+    "id": "house_build_proj_002_3_1103",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1103",
+    "floor": 11,
+    "status": "SOLD",
+    "listPrice": 31673,
+    "actualPrice": 29012
+  },
+  {
+    "id": "house_build_proj_002_3_1104",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1104",
+    "floor": 11,
+    "status": "SOLD",
+    "listPrice": 52834,
+    "actualPrice": 48006
+  },
+  {
+    "id": "house_build_proj_002_3_1201",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "1201",
+    "floor": 12,
+    "status": "SOLD",
+    "listPrice": 37990,
+    "actualPrice": 34696
+  },
+  {
+    "id": "house_build_proj_002_3_1202",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1202",
+    "floor": 12,
+    "status": "AVAILABLE",
+    "listPrice": 45724
+  },
+  {
+    "id": "house_build_proj_002_3_1203",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1203",
+    "floor": 12,
+    "status": "LOCKED",
+    "listPrice": 31396
+  },
+  {
+    "id": "house_build_proj_002_3_1204",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1204",
+    "floor": 12,
+    "status": "AVAILABLE",
+    "listPrice": 31396
+  },
+  {
+    "id": "house_build_proj_002_3_1301",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1301",
+    "floor": 13,
+    "status": "AVAILABLE",
+    "listPrice": 45856
+  },
+  {
+    "id": "house_build_proj_002_3_1302",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1302",
+    "floor": 13,
+    "status": "SOLD",
+    "listPrice": 31857,
+    "actualPrice": 30307
+  },
+  {
+    "id": "house_build_proj_002_3_1303",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1303",
+    "floor": 13,
+    "status": "SOLD",
+    "listPrice": 53142,
+    "actualPrice": 50544
+  },
+  {
+    "id": "house_build_proj_002_3_1304",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "1304",
+    "floor": 13,
+    "status": "SOLD",
+    "listPrice": 38100,
+    "actualPrice": 34457
+  },
+  {
+    "id": "house_build_proj_002_3_1401",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1401",
+    "floor": 14,
+    "status": "LOCKED",
+    "listPrice": 31949
+  },
+  {
+    "id": "house_build_proj_002_3_1402",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1402",
+    "floor": 14,
+    "status": "AVAILABLE",
+    "listPrice": 31578
+  },
+  {
+    "id": "house_build_proj_002_3_1403",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1403",
+    "floor": 14,
+    "status": "SOLD",
+    "listPrice": 31578,
+    "actualPrice": 29149
+  },
+  {
+    "id": "house_build_proj_002_3_1404",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1404",
+    "floor": 14,
+    "status": "SOLD",
+    "listPrice": 31949,
+    "actualPrice": 30363
+  },
+  {
+    "id": "house_build_proj_002_3_1501",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1501",
+    "floor": 15,
+    "status": "AVAILABLE",
+    "listPrice": 53449
+  },
+  {
+    "id": "house_build_proj_002_3_1502",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "1502",
+    "floor": 15,
+    "status": "SOLD",
+    "listPrice": 38321,
+    "actualPrice": 36320
+  },
+  {
+    "id": "house_build_proj_002_3_1503",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1503",
+    "floor": 15,
+    "status": "AVAILABLE",
+    "listPrice": 46122
+  },
+  {
+    "id": "house_build_proj_002_3_1504",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1504",
+    "floor": 15,
+    "status": "SOLD",
+    "listPrice": 32042,
+    "actualPrice": 31354
+  },
+  {
+    "id": "house_build_proj_002_3_1601",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1601",
+    "floor": 16,
+    "status": "SOLD",
+    "listPrice": 32134,
+    "actualPrice": 29071
+  },
+  {
+    "id": "house_build_proj_002_3_1602",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1602",
+    "floor": 16,
+    "status": "SOLD",
+    "listPrice": 46255,
+    "actualPrice": 44620
+  },
+  {
+    "id": "house_build_proj_002_3_1603",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1603",
+    "floor": 16,
+    "status": "LOCKED",
+    "listPrice": 31761
+  },
+  {
+    "id": "house_build_proj_002_3_1604",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1604",
+    "floor": 16,
+    "status": "SOLD",
+    "listPrice": 53603,
+    "actualPrice": 49019
+  },
+  {
+    "id": "house_build_proj_002_3_1701",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1701",
+    "floor": 17,
+    "status": "AVAILABLE",
+    "listPrice": 46388
+  },
+  {
+    "id": "house_build_proj_002_3_1702",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1702",
+    "floor": 17,
+    "status": "LOCKED",
+    "listPrice": 46388
+  },
+  {
+    "id": "house_build_proj_002_3_1703",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1703",
+    "floor": 17,
+    "status": "SOLD",
+    "listPrice": 32226,
+    "actualPrice": 30681
+  },
+  {
+    "id": "house_build_proj_002_3_1704",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1704",
+    "floor": 17,
+    "status": "LOCKED",
+    "listPrice": 46388
+  },
+  {
+    "id": "house_build_proj_002_3_1801",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "1801",
+    "floor": 18,
+    "status": "SOLD",
+    "listPrice": 38652,
+    "actualPrice": 36958
+  },
+  {
+    "id": "house_build_proj_002_3_1802",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1802",
+    "floor": 18,
+    "status": "LOCKED",
+    "listPrice": 53911
+  },
+  {
+    "id": "house_build_proj_002_3_1803",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1803",
+    "floor": 18,
+    "status": "SOLD",
+    "listPrice": 46520,
+    "actualPrice": 41876
+  },
+  {
+    "id": "house_build_proj_002_3_1804",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1804",
+    "floor": 18,
+    "status": "AVAILABLE",
+    "listPrice": 46520
+  },
+  {
+    "id": "house_build_proj_002_3_1901",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1901",
+    "floor": 19,
+    "status": "SOLD",
+    "listPrice": 32411,
+    "actualPrice": 31848
+  },
+  {
+    "id": "house_build_proj_002_3_1902",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1902",
+    "floor": 19,
+    "status": "SOLD",
+    "listPrice": 32411,
+    "actualPrice": 31201
+  },
+  {
+    "id": "house_build_proj_002_3_1903",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1903",
+    "floor": 19,
+    "status": "SOLD",
+    "listPrice": 32034,
+    "actualPrice": 29323
+  },
+  {
+    "id": "house_build_proj_002_3_1904",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "1904",
+    "floor": 19,
+    "status": "SOLD",
+    "listPrice": 38762,
+    "actualPrice": 35839
+  },
+  {
+    "id": "house_build_proj_002_3_2001",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "2001",
+    "floor": 20,
+    "status": "SOLD",
+    "listPrice": 38872,
+    "actualPrice": 37344
+  },
+  {
+    "id": "house_build_proj_002_3_2002",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "2002",
+    "floor": 20,
+    "status": "SOLD",
+    "listPrice": 32503,
+    "actualPrice": 29810
+  },
+  {
+    "id": "house_build_proj_002_3_2003",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "2003",
+    "floor": 20,
+    "status": "SOLD",
+    "listPrice": 32125,
+    "actualPrice": 29253
+  },
+  {
+    "id": "house_build_proj_002_3_2004",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "2004",
+    "floor": 20,
+    "status": "SOLD",
+    "listPrice": 54219,
+    "actualPrice": 52472
+  },
+  {
+    "id": "house_build_proj_002_3_2101",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "2101",
+    "floor": 21,
+    "status": "AVAILABLE",
+    "listPrice": 38983
+  },
+  {
+    "id": "house_build_proj_002_3_2102",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "2102",
+    "floor": 21,
+    "status": "SOLD",
+    "listPrice": 32595,
+    "actualPrice": 30491
+  },
+  {
+    "id": "house_build_proj_002_3_2103",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "2103",
+    "floor": 21,
+    "status": "SOLD",
+    "listPrice": 38983,
+    "actualPrice": 37313
+  },
+  {
+    "id": "house_build_proj_002_3_2104",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "2104",
+    "floor": 21,
+    "status": "SOLD",
+    "listPrice": 32217,
+    "actualPrice": 30348
+  },
+  {
+    "id": "house_build_proj_002_3_2201",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "2201",
+    "floor": 22,
+    "status": "AVAILABLE",
+    "listPrice": 32687
+  },
+  {
+    "id": "house_build_proj_002_3_2202",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "2202",
+    "floor": 22,
+    "status": "LOCKED",
+    "listPrice": 47052
+  },
+  {
+    "id": "house_build_proj_002_3_2203",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "2203",
+    "floor": 22,
+    "status": "SOLD",
+    "listPrice": 32687,
+    "actualPrice": 31035
+  },
+  {
+    "id": "house_build_proj_002_3_2204",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "2204",
+    "floor": 22,
+    "status": "LOCKED",
+    "listPrice": 54527
+  },
+  {
+    "id": "house_build_proj_002_3_2301",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "2301",
+    "floor": 23,
+    "status": "SOLD",
+    "listPrice": 54680,
+    "actualPrice": 52370
+  },
+  {
+    "id": "house_build_proj_002_3_2302",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "2302",
+    "floor": 23,
+    "status": "SOLD",
+    "listPrice": 39203,
+    "actualPrice": 37855
+  },
+  {
+    "id": "house_build_proj_002_3_2303",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "2303",
+    "floor": 23,
+    "status": "SOLD",
+    "listPrice": 54680,
+    "actualPrice": 51926
+  },
+  {
+    "id": "house_build_proj_002_3_2304",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "2304",
+    "floor": 23,
+    "status": "LOCKED",
+    "listPrice": 39203
+  },
+  {
+    "id": "house_build_proj_002_3_2401",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "2401",
+    "floor": 24,
+    "status": "SOLD",
+    "listPrice": 54834,
+    "actualPrice": 49872
+  },
+  {
+    "id": "house_build_proj_002_3_2402",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "2402",
+    "floor": 24,
+    "status": "SOLD",
+    "listPrice": 54834,
+    "actualPrice": 53240
+  },
+  {
+    "id": "house_build_proj_002_3_2403",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "2403",
+    "floor": 24,
+    "status": "SUBSCRIBED",
+    "listPrice": 32872
+  },
+  {
+    "id": "house_build_proj_002_3_2404",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "2404",
+    "floor": 24,
+    "status": "SUBSCRIBED",
+    "listPrice": 47317
+  },
+  {
+    "id": "house_build_proj_002_3_2501",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "2501",
+    "floor": 25,
+    "status": "AVAILABLE",
+    "listPrice": 47450
+  },
+  {
+    "id": "house_build_proj_002_3_2502",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "2502",
+    "floor": 25,
+    "status": "SUBSCRIBED",
+    "listPrice": 47450
+  },
+  {
+    "id": "house_build_proj_002_3_2503",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "2503",
+    "floor": 25,
+    "status": "SOLD",
+    "listPrice": 32581,
+    "actualPrice": 31933
+  },
+  {
+    "id": "house_build_proj_002_3_2504",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "2504",
+    "floor": 25,
+    "status": "AVAILABLE",
+    "listPrice": 32964
+  },
+  {
+    "id": "house_build_proj_002_3_2601",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "2601",
+    "floor": 26,
+    "status": "SOLD",
+    "listPrice": 39534,
+    "actualPrice": 36353
+  },
+  {
+    "id": "house_build_proj_002_3_2602",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "2602",
+    "floor": 26,
+    "status": "SOLD",
+    "listPrice": 32672,
+    "actualPrice": 30590
+  },
+  {
+    "id": "house_build_proj_002_3_2603",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "2603",
+    "floor": 26,
+    "status": "AVAILABLE",
+    "listPrice": 55142
+  },
+  {
+    "id": "house_build_proj_002_3_2604",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "2604",
+    "floor": 26,
+    "status": "SOLD",
+    "listPrice": 33056,
+    "actualPrice": 31854
+  },
+  {
+    "id": "house_build_proj_002_3_2701",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "2701",
+    "floor": 27,
+    "status": "LOCKED",
+    "listPrice": 39645
+  },
+  {
+    "id": "house_build_proj_002_3_2702",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "2702",
+    "floor": 27,
+    "status": "LOCKED",
+    "listPrice": 33149
+  },
+  {
+    "id": "house_build_proj_002_3_2703",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "2703",
+    "floor": 27,
+    "status": "SUBSCRIBED",
+    "listPrice": 39645
+  },
+  {
+    "id": "house_build_proj_002_3_2704",
+    "buildingId": "build_proj_002_3",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "2704",
+    "floor": 27,
+    "status": "SOLD",
+    "listPrice": 39645,
+    "actualPrice": 38424
+  },
+  {
+    "id": "house_build_proj_002_4_0101",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0101",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 36776,
+    "actualPrice": 35602
+  },
+  {
+    "id": "house_build_proj_002_4_0102",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0102",
+    "floor": 1,
+    "status": "SOLD",
+    "listPrice": 30750,
+    "actualPrice": 27857
+  },
+  {
+    "id": "house_build_proj_002_4_0201",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "0201",
+    "floor": 2,
+    "status": "SOLD",
+    "listPrice": 30484,
+    "actualPrice": 28007
+  },
+  {
+    "id": "house_build_proj_002_4_0202",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0202",
+    "floor": 2,
+    "status": "AVAILABLE",
+    "listPrice": 44396
+  },
+  {
+    "id": "house_build_proj_002_4_0301",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0301",
+    "floor": 3,
+    "status": "SUBSCRIBED",
+    "listPrice": 30935
+  },
+  {
+    "id": "house_build_proj_002_4_0302",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0302",
+    "floor": 3,
+    "status": "SOLD",
+    "listPrice": 44529,
+    "actualPrice": 40762
+  },
+  {
+    "id": "house_build_proj_002_4_0401",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0401",
+    "floor": 4,
+    "status": "SOLD",
+    "listPrice": 31027,
+    "actualPrice": 30148
+  },
+  {
+    "id": "house_build_proj_002_4_0402",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0402",
+    "floor": 4,
+    "status": "SOLD",
+    "listPrice": 37107,
+    "actualPrice": 36371
+  },
+  {
+    "id": "house_build_proj_002_4_0501",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "0501",
+    "floor": 5,
+    "status": "SOLD",
+    "listPrice": 51911,
+    "actualPrice": 48591
+  },
+  {
+    "id": "house_build_proj_002_4_0502",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0502",
+    "floor": 5,
+    "status": "SOLD",
+    "listPrice": 44794,
+    "actualPrice": 43742
+  },
+  {
+    "id": "house_build_proj_002_4_0601",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "0601",
+    "floor": 6,
+    "status": "AVAILABLE",
+    "listPrice": 52064
+  },
+  {
+    "id": "house_build_proj_002_4_0602",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0602",
+    "floor": 6,
+    "status": "SOLD",
+    "listPrice": 37328,
+    "actualPrice": 34326
+  },
+  {
+    "id": "house_build_proj_002_4_0701",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0701",
+    "floor": 7,
+    "status": "SOLD",
+    "listPrice": 37438,
+    "actualPrice": 36726
+  },
+  {
+    "id": "house_build_proj_002_4_0702",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "0702",
+    "floor": 7,
+    "status": "SOLD",
+    "listPrice": 30940,
+    "actualPrice": 28180
+  },
+  {
+    "id": "house_build_proj_002_4_0801",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "0801",
+    "floor": 8,
+    "status": "SOLD",
+    "listPrice": 31396,
+    "actualPrice": 30675
+  },
+  {
+    "id": "house_build_proj_002_4_0802",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "0802",
+    "floor": 8,
+    "status": "AVAILABLE",
+    "listPrice": 37548
+  },
+  {
+    "id": "house_build_proj_002_4_0901",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0901",
+    "floor": 9,
+    "status": "LOCKED",
+    "listPrice": 45325
+  },
+  {
+    "id": "house_build_proj_002_4_0902",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "0902",
+    "floor": 9,
+    "status": "SOLD",
+    "listPrice": 45325,
+    "actualPrice": 42564
+  },
+  {
+    "id": "house_build_proj_002_4_1001",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1001",
+    "floor": 10,
+    "status": "SOLD",
+    "listPrice": 45458,
+    "actualPrice": 41728
+  },
+  {
+    "id": "house_build_proj_002_4_1002",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1002",
+    "floor": 10,
+    "status": "AVAILABLE",
+    "listPrice": 52680
+  },
+  {
+    "id": "house_build_proj_002_4_1101",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1101",
+    "floor": 11,
+    "status": "SOLD",
+    "listPrice": 45591,
+    "actualPrice": 42931
+  },
+  {
+    "id": "house_build_proj_002_4_1102",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1102",
+    "floor": 11,
+    "status": "LOCKED",
+    "listPrice": 31673
+  },
+  {
+    "id": "house_build_proj_002_4_1201",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1201",
+    "floor": 12,
+    "status": "LOCKED",
+    "listPrice": 52988
+  },
+  {
+    "id": "house_build_proj_002_4_1202",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1202",
+    "floor": 12,
+    "status": "SOLD",
+    "listPrice": 31396,
+    "actualPrice": 28971
+  },
+  {
+    "id": "house_build_proj_002_4_1301",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1301",
+    "floor": 13,
+    "status": "SOLD",
+    "listPrice": 31857,
+    "actualPrice": 29312
+  },
+  {
+    "id": "house_build_proj_002_4_1302",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "1302",
+    "floor": 13,
+    "status": "AVAILABLE",
+    "listPrice": 38100
+  },
+  {
+    "id": "house_build_proj_002_4_1401",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1401",
+    "floor": 14,
+    "status": "SOLD",
+    "listPrice": 53296,
+    "actualPrice": 52326
+  },
+  {
+    "id": "house_build_proj_002_4_1402",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1402",
+    "floor": 14,
+    "status": "SOLD",
+    "listPrice": 31949,
+    "actualPrice": 31177
+  },
+  {
+    "id": "house_build_proj_002_4_1501",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1501",
+    "floor": 15,
+    "status": "SOLD",
+    "listPrice": 32042,
+    "actualPrice": 31691
+  },
+  {
+    "id": "house_build_proj_002_4_1502",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_1",
+    "roomNumber": "1502",
+    "floor": 15,
+    "status": "AVAILABLE",
+    "listPrice": 32042
+  },
+  {
+    "id": "house_build_proj_002_4_1601",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "1601",
+    "floor": 16,
+    "status": "AVAILABLE",
+    "listPrice": 46255
+  },
+  {
+    "id": "house_build_proj_002_4_1602",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "1602",
+    "floor": 16,
+    "status": "LOCKED",
+    "listPrice": 38431
+  },
+  {
+    "id": "house_build_proj_002_4_1701",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1701",
+    "floor": 17,
+    "status": "AVAILABLE",
+    "listPrice": 31852
+  },
+  {
+    "id": "house_build_proj_002_4_1702",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1702",
+    "floor": 17,
+    "status": "SOLD",
+    "listPrice": 31852,
+    "actualPrice": 29052
+  },
+  {
+    "id": "house_build_proj_002_4_1801",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "1801",
+    "floor": 18,
+    "status": "SOLD",
+    "listPrice": 38652,
+    "actualPrice": 36583
+  },
+  {
+    "id": "house_build_proj_002_4_1802",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "1802",
+    "floor": 18,
+    "status": "SOLD",
+    "listPrice": 38652,
+    "actualPrice": 35061
+  },
+  {
+    "id": "house_build_proj_002_4_1901",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "1901",
+    "floor": 19,
+    "status": "SOLD",
+    "listPrice": 54065,
+    "actualPrice": 49998
+  },
+  {
+    "id": "house_build_proj_002_4_1902",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "1902",
+    "floor": 19,
+    "status": "AVAILABLE",
+    "listPrice": 32034
+  },
+  {
+    "id": "house_build_proj_002_4_2001",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "2001",
+    "floor": 20,
+    "status": "AVAILABLE",
+    "listPrice": 32125
+  },
+  {
+    "id": "house_build_proj_002_4_2002",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_4",
+    "roomNumber": "2002",
+    "floor": 20,
+    "status": "SOLD",
+    "listPrice": 46786,
+    "actualPrice": 45146
+  },
+  {
+    "id": "house_build_proj_002_4_2101",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_3",
+    "roomNumber": "2101",
+    "floor": 21,
+    "status": "AVAILABLE",
+    "listPrice": 38983
+  },
+  {
+    "id": "house_build_proj_002_4_2102",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_2",
+    "roomNumber": "2102",
+    "floor": 21,
+    "status": "SOLD",
+    "listPrice": 32217,
+    "actualPrice": 30301
+  },
+  {
+    "id": "house_build_proj_002_4_2201",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "2201",
+    "floor": 22,
+    "status": "SOLD",
+    "listPrice": 54527,
+    "actualPrice": 51214
+  },
+  {
+    "id": "house_build_proj_002_4_2202",
+    "buildingId": "build_proj_002_4",
+    "unitTypeId": "ut_proj_002_5",
+    "roomNumber": "2202",
+    "floor": 22,
+    "status": "AVAILABLE",
+    "listPrice": 54527
+  }
+]

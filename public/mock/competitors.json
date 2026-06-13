@@ -1,0 +1,29 @@
+[
+  {
+    "id": "comp_001",
+    "name": "江景华府",
+    "distance": 1.2,
+    "totalHouses": 600,
+    "soldHouses": 420,
+    "avgPrice": 42000,
+    "openDate": "2025-05-01"
+  },
+  {
+    "id": "comp_002",
+    "name": "城市之星",
+    "distance": 2.5,
+    "totalHouses": 450,
+    "soldHouses": 310,
+    "avgPrice": 38000,
+    "openDate": "2025-07-15"
+  },
+  {
+    "id": "comp_003",
+    "name": "绿洲花园",
+    "distance": 3.8,
+    "totalHouses": 520,
+    "soldHouses": 280,
+    "avgPrice": 35000,
+    "openDate": "2025-09-01"
+  }
+]

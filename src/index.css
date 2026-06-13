@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg-primary: #0F1923;
+  --color-bg-secondary: #1A2B3C;
+  --color-bg-tertiary: #233547;
+  --color-accent-gold: #D4A843;
+  --color-accent-gold-light: #E8C77A;
+  --color-accent-gold-dark: #B8922E;
+  --color-success: #00C48C;
+  --color-warning: #FFA940;
+  --color-danger: #FF4757;
+  --color-info: #3B82F6;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #A0AEC0;
+  --color-text-muted: #718096;
+  --color-border: #2D4A63;
+  --color-chart-1: #D4A843;
+  --color-chart-2: #00C48C;
+  --color-chart-3: #3B82F6;
+  --color-chart-4: #FF6B9D;
+  --color-chart-5: #9F7AEA;
+  --color-chart-6: #48BB78;
+  --color-chart-7: #ED8936;
+  --color-chart-8: #F56565;
+  --font-display: 'DIN Alternate', 'Oswald', sans-serif;
+  --font-body: 'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif;
+  --shadow-glow: 0 0 20px rgba(212, 168, 67, 0.15);
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.02em;
+}
+
+.bg-grid {
+  background-image: 
+    linear-gradient(rgba(212, 168, 67, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(212, 168, 67, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.glow-text {
+  text-shadow: 0 0 10px rgba(212, 168, 67, 0.5);
+}
+
+.card-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow), var(--shadow-card);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent-gold);
+}
+
+@keyframes pulse-gold {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+.animate-pulse-gold {
+  animation: pulse-gold 2s ease-in-out infinite;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-in {
+  animation: slideIn 0.4s ease-out forwards;
+}

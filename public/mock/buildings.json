@@ -1,0 +1,74 @@
+[
+  {
+    "id": "build_proj_001_1",
+    "projectId": "proj_001",
+    "name": "1号楼",
+    "floors": 30,
+    "totalUnits": 90,
+    "unitsPerFloor": 3
+  },
+  {
+    "id": "build_proj_001_2",
+    "projectId": "proj_001",
+    "name": "2号楼",
+    "floors": 23,
+    "totalUnits": 46,
+    "unitsPerFloor": 2
+  },
+  {
+    "id": "build_proj_001_3",
+    "projectId": "proj_001",
+    "name": "3号楼",
+    "floors": 28,
+    "totalUnits": 112,
+    "unitsPerFloor": 4
+  },
+  {
+    "id": "build_proj_001_4",
+    "projectId": "proj_001",
+    "name": "5号楼",
+    "floors": 27,
+    "totalUnits": 81,
+    "unitsPerFloor": 3
+  },
+  {
+    "id": "build_proj_001_5",
+    "projectId": "proj_001",
+    "name": "6号楼",
+    "floors": 28,
+    "totalUnits": 56,
+    "unitsPerFloor": 2
+  },
+  {
+    "id": "build_proj_002_1",
+    "projectId": "proj_002",
+    "name": "1号楼",
+    "floors": 26,
+    "totalUnits": 52,
+    "unitsPerFloor": 2
+  },
+  {
+    "id": "build_proj_002_2",
+    "projectId": "proj_002",
+    "name": "2号楼",
+    "floors": 20,
+    "totalUnits": 80,
+    "unitsPerFloor": 4
+  },
+  {
+    "id": "build_proj_002_3",
+    "projectId": "proj_002",
+    "name": "3号楼",
+    "floors": 27,
+    "totalUnits": 108,
+    "unitsPerFloor": 4
+  },
+  {
+    "id": "build_proj_002_4",
+    "projectId": "proj_002",
+    "name": "5号楼",
+    "floors": 22,
+    "totalUnits": 44,
+    "unitsPerFloor": 2
+  }
+]

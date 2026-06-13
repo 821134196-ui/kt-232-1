@@ -1,0 +1,92 @@
+[
+  {
+    "id": "ut_proj_001_1",
+    "projectId": "proj_001",
+    "name": "精致一居",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 89,
+    "listPrice": 30091,
+    "totalUnits": 30
+  },
+  {
+    "id": "ut_proj_001_2",
+    "projectId": "proj_001",
+    "name": "舒适两居",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 102,
+    "listPrice": 31396,
+    "totalUnits": 40
+  },
+  {
+    "id": "ut_proj_001_3",
+    "projectId": "proj_001",
+    "name": "经典三居",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": 140,
+    "listPrice": 37201,
+    "totalUnits": 50
+  },
+  {
+    "id": "ut_proj_001_4",
+    "projectId": "proj_001",
+    "name": "豪华四居",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": 169,
+    "listPrice": 43211,
+    "totalUnits": 25
+  },
+  {
+    "id": "ut_proj_002_1",
+    "projectId": "proj_002",
+    "name": "精致一居",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 93,
+    "listPrice": 30750,
+    "totalUnits": 30
+  },
+  {
+    "id": "ut_proj_002_2",
+    "projectId": "proj_002",
+    "name": "舒适两居",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 99,
+    "listPrice": 30393,
+    "totalUnits": 40
+  },
+  {
+    "id": "ut_proj_002_3",
+    "projectId": "proj_002",
+    "name": "经典三居",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": 131,
+    "listPrice": 36776,
+    "totalUnits": 50
+  },
+  {
+    "id": "ut_proj_002_4",
+    "projectId": "proj_002",
+    "name": "豪华四居",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": 152,
+    "listPrice": 44263,
+    "totalUnits": 25
+  },
+  {
+    "id": "ut_proj_002_5",
+    "projectId": "proj_002",
+    "name": "顶层复式",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "area": 188,
+    "listPrice": 51295,
+    "totalUnits": 10
+  }
+]

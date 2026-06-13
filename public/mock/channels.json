@@ -1,0 +1,38 @@
+[
+  {
+    "id": "chan_001",
+    "name": "线上广告",
+    "type": "ONLINE",
+    "cost": 150000
+  },
+  {
+    "id": "chan_002",
+    "name": "线下门店",
+    "type": "OFFLINE",
+    "cost": 200000
+  },
+  {
+    "id": "chan_003",
+    "name": "中介渠道",
+    "type": "AGENT",
+    "cost": 250000
+  },
+  {
+    "id": "chan_004",
+    "name": "老带新",
+    "type": "REFERRAL",
+    "cost": 80000
+  },
+  {
+    "id": "chan_005",
+    "name": "拓客活动",
+    "type": "OTHER",
+    "cost": 120000
+  },
+  {
+    "id": "chan_006",
+    "name": "自然来访",
+    "type": "OTHER",
+    "cost": 50000
+  }
+]

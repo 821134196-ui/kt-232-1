@@ -1,0 +1,20 @@
+[
+  {
+    "id": "proj_001",
+    "name": "滨江壹号",
+    "address": "上海市浦东新区滨江大道888号",
+    "totalHouses": 385,
+    "openDate": "2025-06-01",
+    "targetSellThroughRate": 0.8,
+    "monthlyTarget": 30
+  },
+  {
+    "id": "proj_002",
+    "name": "中央公园",
+    "address": "上海市徐汇区中央公园路666号",
+    "totalHouses": 284,
+    "openDate": "2025-08-01",
+    "targetSellThroughRate": 0.75,
+    "monthlyTarget": 25
+  }
+]
